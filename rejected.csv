@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h
-2026-11-11T17:20:24+00:00,solana:8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump,solana,8DwAf1oQ11Ch86SNGcbBppFqf1RZJ74T7mdNuNBtpump,VI,tier B,72,0.00005466,16616.92,23261.63,54661,0.4,350,325,49.86,49.86,3.041e-05,2.812e-05,1.813e-05
 2026-11-11T17:30:20+00:00,solana:7evRgu7LBmUfZP5LwX46sceYhrBcvgKmhS68DCZTpump,solana,7evRgu7LBmUfZP5LwX46sceYhrBcvgKmhS68DCZTpump,LENDX,liquidity,45,0.00001141,,21957.81,11414.2,0.29,426,268,324,324,1.174e-05,2.701e-06,2.547e-06
 2026-11-11T17:30:20+00:00,solana:89iRVoDVPd8tuRrMyhgPfe58eDneasPsdEVu5AUMpump,solana,89iRVoDVPd8tuRrMyhgPfe58eDneasPsdEVu5AUMpump,LuckyCoin,tier B,82,0.0001584,29086.25,159682.08,154768,1.48,189,232,426,354,0.0007705,0.0005144,0.0003856
 2026-11-11T17:30:20+00:00,solana:74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX,solana,74xFKmxYk33yFdnWHh6VbKECnBw2cEhEa1dBqnmDHPNX,GTA$,tier B,67,0.00003991,16961.29,19165.31,38027,0.82,225,152,-28.81,-28.81,6.708e-05,2.912e-05,4.661e-05
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-11-29T11:10:19+00:00,solana:9iTnbEw2f45sMr2F5uMkzSTsr8kscZR9wdWJqgM7bonk,solana,9iTnbEw2f45sMr2F5uMkzSTsr8kscZR9wdWJqgM7bonk,Flucape,liquidity,35,0.1327,0,21463.74,132703,5.18,151,40,,52.7,,,
 2026-11-29T11:10:19+00:00,solana:Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump,solana,Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump,噗噗,liquidity,60,0.00001462,,107773.04,14629.58,2.21,1594,1244,4.55,486,,,
 2026-11-29T11:20:24+00:00,solana:5U4yGCZAefSuoXbS3zedUqWdNKsL22fKbZ5orA97pump,solana,5U4yGCZAefSuoXbS3zedUqWdNKsL22fKbZ5orA97pump,大黄,liquidity,35,0.000007575,,16909.61,7575.35,1684.86,242,185,207,227,,,
+2026-11-29T12:00:20+00:00,elysium:0xBBe3738F9FBbCC483901B16111aBdb1bF8a36652,elysium,0xBBe3738F9FBbCC483901B16111aBdb1bF8a36652,EREBUS,liquidity,65,0.000005288,4837.03,43797.91,4984,2.51,489,311,-57.1,81.26,,,
