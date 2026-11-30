@@ -1,5 +1,4 @@
 [
-  "robinhood:0x9C5B04cD5c6a09F91Db2B618A7b2820545cdB78B",
   "robinhood:0x78D59683da7fE1C598418226Fc8Ce619EFda9494",
   "robinhood:0xc30BC7E3bC20ca9ec03Cd9a16e21A5c82E770B5e",
   "robinhood:0x8eE7e7E4Fc43d459DB5F4c70F786B4F0D8D3903B",
@@ -998,5 +997,6 @@
   "solana:2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK",
   "solana:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
   "solana:F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump",
-  "solana:4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump"
+  "solana:4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump",
+  "solana:4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump"
 ]
