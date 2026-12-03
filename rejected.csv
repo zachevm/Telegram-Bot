@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h
-2026-11-14T12:20:23+00:00,solana:6Nh9cmDoQvd2FvjNm44VmTwbyiKtxgmM7SCuhREhpump,solana,6Nh9cmDoQvd2FvjNm44VmTwbyiKtxgmM7SCuhREhpump,GTA$,price change,90,0.0003708,57762.89,657919.3,358711,0.69,8479,6078,616,616,0.0003845,0.0001137,0.0001481
-2026-11-14T12:30:18+00:00,solana:5PTRrj21xQKMpbQuGwWFNMUTQTmYKcE5nBuDuhbdpump,solana,5PTRrj21xQKMpbQuGwWFNMUTQTmYKcE5nBuDuhbdpump,CLAU,liquidity,35,,,0,,0.12,1013,701,,,NA,NA,NA
 2026-11-14T12:30:18+00:00,solana:5R9MnNEGLpsvq6wNmAkh82peNLqwfSTyu5ny9ezPzhot,solana,5R9MnNEGLpsvq6wNmAkh82peNLqwfSTyu5ny9ezPzhot,HOT,liquidity,45,0.000009120,,36272.06,9120.22,0.2,592,374,250,250,2e-05,3.213e-06,2.351e-06
 2026-11-14T12:30:18+00:00,solana:CqzqzF4iSsxhfUCTFAQEQfaJ2LNkRxtLfoY1o5oC5Lm1,solana,CqzqzF4iSsxhfUCTFAQEQfaJ2LNkRxtLfoY1o5oC5Lm1,HEDGE,liquidity,40,0.000007578,,12467.83,7578.31,0.5,208,114,76.29,76.29,4.502e-06,4.366e-06,4.291e-06
 2026-11-14T12:30:18+00:00,bsc:0x0A90e9911fBB3e18D0AEd2Eb33b00dCdF1477777,bsc,0x0A90e9911fBB3e18D0AEd2Eb33b00dCdF1477777,邪教,tier B,72,0.00003248,16072.59,32269.04,32330,0.36,395,465,-24.64,-24.64,3.197e-05,6.521e-06,5.608e-06
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-03T05:40:25+00:00,solana:9hmMNLtDeY8Y7Xj5a32vAwWH8xEz6HwxQkE5agq1Jcip,solana,9hmMNLtDeY8Y7Xj5a32vAwWH8xEz6HwxQkE5agq1Jcip,QEPE,liquidity,30,,,,,1305.82,1291,725,,,,,
 2026-12-03T05:40:25+00:00,solana:5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump,solana,5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump,Wheel,liquidity,40,0.00001650,,24304.88,16504.46,0.35,303,178,727,727,,,
 2026-12-03T05:50:24+00:00,solana:AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump,solana,AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump,Pixel,liquidity,50,0.00001342,,99201.95,13423.89,0.66,1752,1111,473,473,,,
+2026-12-03T06:00:25+00:00,solana:7nN6wPR3ignKkVWsxDxJPqsoW5kSmJeZK4oD2CZupump,solana,7nN6wPR3ignKkVWsxDxJPqsoW5kSmJeZK4oD2CZupump,RSA-2048,liquidity,10,0.000002024,,0.47,2024.84,51.0,0,1,,,,,
+2026-12-03T06:00:25+00:00,solana:CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB,solana,CzJcUEJWPEVSsGk4izHpnUcBoWetutJztG336mpQAwcB,COSMOBOT,liquidity,35,0.000003605,,6350.15,3605.95,14.16,100,69,29.61,62.94,,,
