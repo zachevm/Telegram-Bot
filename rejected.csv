@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h
-2026-11-14T23:20:18+00:00,solana:6akHw4LmWibB1uGhrr4vUf3FKkiK1NVfXVxucEuqmine,solana,6akHw4LmWibB1uGhrr4vUf3FKkiK1NVfXVxucEuqmine,mine,tier B,72,0.00002610,10084.7,17159.57,26073,0.11,324,508,-8.45,-8.45,1.473e-05,1.179e-05,3.041e-06
 2026-11-14T23:30:17+00:00,solana:Hi6qQHwHBnx9uaxT3KyBxaHaUn4JTAG6ijygQbiopump,solana,Hi6qQHwHBnx9uaxT3KyBxaHaUn4JTAG6ijygQbiopump,SWIF,tier B,67,0.0001263,23803.49,82769.14,126340,0.34,4050,823,280,280,0.0001534,1.352e-06,1.357e-06
 2026-11-14T23:30:17+00:00,solana:AvRSpY1rPA9iVFxYHc5D5JQW6oU5tjGQZdsW2e5upump,solana,AvRSpY1rPA9iVFxYHc5D5JQW6oU5tjGQZdsW2e5upump,Bear,tier B,77,0.00002659,10451.66,95230.56,26563,0.19,2406,1478,-3.93,-3.93,0.0001041,7.517e-06,3.563e-06
 2026-11-14T23:30:17+00:00,solana:FLTiTwvbBRZqjkwqAqAfpX4pVZuimFwx2Qi2467zpump,solana,FLTiTwvbBRZqjkwqAqAfpX4pVZuimFwx2Qi2467zpump,BEAR,liquidity,50,0.00003165,,78231.37,31655.86,0.41,1443,822,340,340,7.092e-06,8.159e-06,5.911e-06
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-03T21:00:25+00:00,solana:J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump,solana,J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump,Lucy,liquidity,50,0.000009436,,72661.3,9436.17,0.41,1765,1155,373,373,,,
 2026-12-03T21:10:26+00:00,solana:HmVVyCdVMBmFZfVnuLNjjsWA9cxjnCjxih79v5FSpump,solana,HmVVyCdVMBmFZfVnuLNjjsWA9cxjnCjxih79v5FSpump,Sentinel,liquidity,45,0.000007358,,20984,7358.51,0.08,393,259,271,271,,,
 2026-12-03T21:10:26+00:00,solana:GKKcgc6Vu2P5MR8ZsbWuvMeeBrJqfgSxaKD4WUi8XcX6,solana,GKKcgc6Vu2P5MR8ZsbWuvMeeBrJqfgSxaKD4WUi8XcX6,REMUS,liquidity,45,0.00001381,,26518.1,13816.33,0.59,406,305,568,568,,,
+2026-12-03T21:20:19+00:00,solana:8im6ALUV8np4rqiKzxUuB2HZwf8VuoYfMjW3aEpZpump,solana,8im6ALUV8np4rqiKzxUuB2HZwf8VuoYfMjW3aEpZpump,PQS,liquidity,45,0.000008406,,37334.24,8406.9,0.23,719,520,324,324,,,
