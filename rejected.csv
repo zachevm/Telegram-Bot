@@ -5935,7 +5935,7 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-03T15:40:31+00:00,solana:4AeEQeumYJ7FQpQ3def2ab9zQG9WuFmWHMj93G4spump,solana,4AeEQeumYJ7FQpQ3def2ab9zQG9WuFmWHMj93G4spump,MI,liquidity,30,0.000003136,,3251.88,3136.49,0.35,30,36,-17.96,-17.96,3.136e-06,3.156e-06,
 2026-12-03T15:40:31+00:00,solana:BFceckuvTrUbrEP9H9dzChY6EK2wmHTFKYVkArtneQYL,solana,BFceckuvTrUbrEP9H9dzChY6EK2wmHTFKYVkArtneQYL,CHAIR1,liquidity,25,0.000001892,,72.02,1892.29,23.73,11,8,-7.4,-5.97,1.892e-06,1.892e-06,
 2026-12-03T15:40:31+00:00,solana:7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump,solana,7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump,LMEOW,price change,77,0.0002565,34004.05,108689.9,256418,0.51,2819,927,684,684,0.0001416,1.339e-06,
-2026-12-03T15:50:21+00:00,solana:CEBvxkwSnxqMTBQzYP6aBpiQYJiQsVaoLiNeDFn6pump,solana,CEBvxkwSnxqMTBQzYP6aBpiQYJiQsVaoLiNeDFn6pump,LUTCHIP,liquidity,40,0.09868,0,25229.2,98683,4.61,200,69,,50.91,0.09868,,
+2026-12-03T15:50:21+00:00,solana:CEBvxkwSnxqMTBQzYP6aBpiQYJiQsVaoLiNeDFn6pump,solana,CEBvxkwSnxqMTBQzYP6aBpiQYJiQsVaoLiNeDFn6pump,LUTCHIP,liquidity,40,0.09868,0,25229.2,98683,4.61,200,69,,50.91,0.09868,0.04294,
 2026-12-03T16:00:30+00:00,solana:4NZnSSjhuNTu7gfhshnUnjgwxEuKzReTvjvDFMZqpump,solana,4NZnSSjhuNTu7gfhshnUnjgwxEuKzReTvjvDFMZqpump,CHAIR1,liquidity,10,0.000001983,,27.97,1983.51,55.33,0,2,,-2.23,1.983e-06,,
 2026-12-03T16:00:30+00:00,solana:9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump,solana,9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump,INO,liquidity,50,0.00001363,,82678.09,13635.4,0.35,1122,1177,623,623,2.38e-06,,
 2026-12-03T16:10:22+00:00,solana:ZSjqNbEwqduhmAMfkXNTivV6vwe4s6b88vSNc5ppump,solana,ZSjqNbEwqduhmAMfkXNTivV6vwe4s6b88vSNc5ppump,SUPREME,liquidity,15,,,,,44.82,2,1,,-1.41,NA,,
