@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h
-2026-11-15T08:10:17+00:00,robinhood:0xf98be3a7980c66b0f4d9aabcecebad0dd3c9a5a1,robinhood,0xf98be3a7980c66b0f4d9aabcecebad0dd3c9a5a1,NIFTY,tier B,57,0.00004771,17075.8,10018.03,47511,0.12,110,55,41.76,41.76,1.142e-05,1.2e-05,9.67e-06
 2026-11-15T08:10:18+00:00,solana:FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump,solana,FxoXV4C8DTSYeg5dSXrEsr45zzr8tpNbsrpoiZ8Kpump,FUTA,liquidity,75,0.000007359,4901.24,238646.87,7148,2.2,4844,3650,-13.94,-74.04,3.378e-06,2.457e-06,1.762e-06
 2026-11-15T08:20:17+00:00,solana:5r6uX887ZxsPG6iEdyyU2sQTFMpwHVzqVFkANuepump,solana,5r6uX887ZxsPG6iEdyyU2sQTFMpwHVzqVFkANuepump,CLOCKED,price change,90,0.0006554,57468.64,819428.74,646940,18.16,7423,6687,15.55,589,0.0006316,1.392e-06,1.384e-06
 2026-11-15T08:30:19+00:00,solana:8T1t6MkXvmTaJdQwBjmyyM8aVsjouG61P1Lvvx5mpump,solana,8T1t6MkXvmTaJdQwBjmyyM8aVsjouG61P1Lvvx5mpump,MENTAT,liquidity,25,0.000005374,,7163.66,5374.1,,136,65,163,163,2.105e-06,2.011e-06,2.011e-06
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-04T10:30:27+00:00,solana:Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump,solana,Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump,חתול,liquidity,45,0.00001615,,43372.83,16150.54,0.47,800,528,360,360,,,
 2026-12-04T10:30:27+00:00,solana:Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump,solana,Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump,JEW,liquidity,45,0.000009425,,35896.86,9425.3,0.25,621,438,104,104,,,
 2026-12-04T10:30:27+00:00,bsc:0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d,bsc,0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d,NaiWa,price change,80,0.1459,387026,13274845.77,14594651,2.47,2446,225,93.75,29068,,,
+2026-12-04T10:40:22+00:00,solana:8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump,solana,8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump,PerpsCard,liquidity,45,0.000006783,,29215.39,6783.17,0.96,413,335,257,257,,,
