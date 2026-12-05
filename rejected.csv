@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-15T21:30:19+00:00,solana:Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump,solana,Anw7pNWsHR4oRT5Mb5fYDghjhBD4wNtJ9xqT8uvopump,UTYAN,tier B,77,0.00002829,11129.7,55102.13,28292,0.15,865,730,-0.4,-0.4,8.902e-06,2.888e-06,2.322e-06,
 2026-11-15T21:40:18+00:00,solana:5yXxVaEA4mE9Xi5qJJwBqPNj192S2xaHrQBo3R3Xpump,solana,5yXxVaEA4mE9Xi5qJJwBqPNj192S2xaHrQBo3R3Xpump,Emojis,tier B,87,0.0002536,48859.06,141495.75,246036,1.81,1924,1560,-37.18,421,0.0003133,0.0001984,0.0002017,
 2026-11-15T21:50:20+00:00,solana:ANieheJhnqS9dazFvYkxQgpdKwakNt8J9rhfAFntpump,solana,ANieheJhnqS9dazFvYkxQgpdKwakNt8J9rhfAFntpump,67MAS,liquidity,25,0.00002128,,7926.72,21286.43,0.13,82,40,106,106,2.022e-06,2.022e-06,1.975e-06,
 2026-11-15T21:50:20+00:00,robinhood:0xa06C6B3D518B1Ed11caB00651bFAbaCBB20F5C4a,robinhood,0xa06C6B3D518B1Ed11caB00651bFAbaCBB20F5C4a,GC,liquidity,5,0.00002143,24.24,6.6,21433,0.65,0,2,-14.05,-14.05,9.63e-05,9.63e-05,3.85e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T15:50:24+00:00,robinhood:0x9aC9B3e86e755a01C19f25E046f2B26094FDaffB,robinhood,0x9aC9B3e86e755a01C19f25E046f2B26094FDaffB,P=NIS,liquidity,65,0.000001311,1315.63,76452.28,1312,0.87,351,460,-20.55,-20.55,,,,
 2026-12-05T16:00:27+00:00,solana:4kxBv6VidR6hryy4pbqF4d9n3YutYKnzqn7jLuTAN3Yd,solana,4kxBv6VidR6hryy4pbqF4d9n3YutYKnzqn7jLuTAN3Yd,ADATTA,liquidity,20,0.6373,114.68,11.46,637340640,15.56,4,4,,-17.25,,,,
 2026-12-05T16:00:27+00:00,solana:GGpLrASVZCRW51U1bkQ5mw7bKY3Xx4Ue3SyrYoZgpump,solana,GGpLrASVZCRW51U1bkQ5mw7bKY3Xx4Ue3SyrYoZgpump,StarkFun,liquidity,30,,,,,0.19,137,95,,,,,,
+2026-12-05T16:10:21+00:00,solana:6eXunNm5BNNjBTEzbFpQiC2UFwyztB4raMRGJvEtpump,solana,6eXunNm5BNNjBTEzbFpQiC2UFwyztB4raMRGJvEtpump,MANGIONE,liquidity,25,0.000001581,,1932.61,1581.66,0.12,28,20,-13.55,-13.55,,,,
