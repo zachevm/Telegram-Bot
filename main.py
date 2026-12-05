@@ -60,7 +60,7 @@ ALERTS_FILE = "alerts.csv"      # every delivered alert + what its price did aft
 REJECTED_FILE = "rejected.csv"  # tokens the filters rejected + what their price did afterwards
 RUNS_FILE = "runs.csv"          # one row per run with the SUMMARY counts
 PATHS_FILE = "alert_paths.csv"  # each alert's price every ~10 minutes for 24h (for testing exit rules)
-MAX_PATH_ROWS = 40000
+MAX_PATH_ROWS = 100000
 MAX_ALERT_ROWS = 5000
 MAX_REJECTED_ROWS = 6000
 MAX_RUN_ROWS = 5000
@@ -74,7 +74,7 @@ MAX_TRACKING_CALLS = 40         # cap on DexScreener price lookups per run for t
 # MAX_ALERTS_PER_CHAIN_PER_RUN stops one busy chain (Solana) from using up all the slots in a run.
 # Set TIERING_ENABLED = False to send every chain's tokens.
 TIERING_ENABLED = True
-ALLOWED_CHAINS = {"solana", "ethereum", "bsc", "base", "robinhood"}
+ALLOWED_CHAINS = {"solana", "ethereum", "bsc", "base"}
 CHAIN_MIN_LIQUIDITY_USD = {"robinhood": 33_000}
 CHAIN_LABELS = {"solana": "SOLANA", "ethereum": "ETH", "bsc": "BSC", "base": "BASE", "robinhood": "ROBINHOOD"}
 MAX_ALERTS_PER_CHAIN_PER_RUN = 2
@@ -332,7 +332,7 @@ def build_links_text(token, dex_url):
 # TELEGRAM MESSAGE
 # ============================================================
 
-def build_message(token, pair, tags=None):
+def build_message(token, pair, tags=None, check=None):
     chain = token.get("chainId", "Unknown")
     address = token.get("tokenAddress", "Unknown")
     base_token = pair.get("baseToken") or {}
@@ -374,6 +374,7 @@ def build_message(token, pair, tags=None):
         tag_lines += f"🔥 <b>TRENDING TOPIC:</b> {html.escape(str(tags['topic']))}\n"
     if tags and tags.get("onchain"):
         tag_lines += "📈 <b>TRENDING ON-CHAIN</b>\n"
+    tag_lines += checklist_line(check)
 
     message = (
         f"🚨 <b>{html.escape(CHAIN_LABELS.get(str(chain).lower(), str(chain).upper()))} CALL</b>\n{tag_lines}\n"
@@ -459,11 +460,13 @@ ALERT_FIELDS = [
     "time", "token_id", "chain", "address", "symbol", "score", "price_usd",
     "liquidity_usd", "volume_24h", "market_cap", "age_hours", "buys_24h", "sells_24h",
     "change_1h", "change_24h", "price_1h", "price_6h", "price_24h", "max_price", "min_price", "tag",
+    "check", "chk_top1", "chk_top10", "chk_insiders", "chk_creator", "chk_lp_locked", "chk_mint_open",
+    "chk_freeze_open", "chk_danger", "chk_score", "chk_holders", "chk_fails",
 ]
 REJECTED_FIELDS = [
     "time", "token_id", "chain", "address", "symbol", "reason", "score", "price_usd",
     "liquidity_usd", "volume_24h", "market_cap", "age_hours", "buys_24h", "sells_24h",
-    "change_1h", "change_24h", "price_1h", "price_6h", "price_24h",
+    "change_1h", "change_24h", "price_1h", "price_6h", "price_24h", "chk_fails",
 ]
 PATH_FIELDS = ["token_id", "minutes", "price"]
 RUN_FIELDS = [
@@ -472,6 +475,7 @@ RUN_FIELDS = [
     "rej_bad_data", "low_score", "accepted", "alerts_sent", "group_sends", "dm_sends",
     "no_delivery", "session_failed", "tracking_calls", "tier_b",
     "trend_topics", "topic_tokens", "gecko_tokens", "tagged",
+    "checks", "check_pass", "check_fail", "check_unknown",
 ]
 
 # Outcome checks: a price is recorded when a row is 1h, 6h and 24h old.
@@ -544,7 +548,7 @@ def safe_score(pair):
     except Exception:
         return ""
 
-def make_alert_row(token, pair, token_id, score, tag=""):
+def make_alert_row(token, pair, token_id, score, tag="", chk=None):
     row = {
         "time": now_iso(),
         "token_id": token_id,
@@ -558,9 +562,12 @@ def make_alert_row(token, pair, token_id, score, tag=""):
     row.update(pair_metrics(pair))
     row["max_price"] = row["price_usd"]
     row["min_price"] = row["price_usd"]
+    if chk:
+        row["check"] = chk["status"]
+        row.update(chk["fields"])
     return row
 
-def make_reject_row(token, pair, token_id, reason, score):
+def make_reject_row(token, pair, token_id, reason, score, extra=None):
     row = {
         "time": now_iso(),
         "token_id": token_id,
@@ -572,6 +579,8 @@ def make_reject_row(token, pair, token_id, reason, score):
         "price_1h": "", "price_6h": "", "price_24h": "",
     }
     row.update(pair_metrics(pair))
+    if extra:
+        row.update(extra)
     return row
 
 def fetch_prices(wanted, max_calls=MAX_TRACKING_CALLS):
@@ -679,7 +688,8 @@ def update_outcomes(alert_rows, rejected_rows, path_rows=None):
                 hi = lo = price
             row["max_price"] = f"{max(hi, price):.12g}"
             row["min_price"] = f"{min(lo, price):.12g}"
-            if path_rows is not None:
+            if path_rows is not None and (str(row.get("chain", "")).lower() != "solana"
+                                          or row.get("check") == "pass" or row.get("tag")):
                 path_rows.append({"token_id": row.get("token_id", ""), "minutes": int(round(age * 60)),
                                   "price": f"{price:.12g}"})
         updated += 1
@@ -848,6 +858,123 @@ def tags_to_text(tags):
     return " + ".join(parts)
 
 # ============================================================
+# SOLANA CHECKLIST (RugCheck: free, no key). The checks pro traders repeat: top holders, insiders/bundles,
+# dev holding, mint and freeze authority, locked liquidity.
+#   CHECKLIST_MODE = "tag":    send everything; show the result on the alert and log it (use this to test).
+#   CHECKLIST_MODE = "filter": hold back Solana tokens that fail (logged as "failed checklist", still tracked).
+# A missing or unreadable report is "unknown": sent in tag mode, held for the next run in filter mode.
+# ============================================================
+
+CHECKLIST_ENABLED = True
+CHECKLIST_MODE = "tag"
+RUGCHECK_URL = "https://api.rugcheck.xyz/v1/tokens/{mint}/report"
+MAX_CHECKS_PER_RUN = 12
+CHECK_MAX_TOP10_PCT = 30        # top 10 holders, excluding pools
+CHECK_MAX_TOP1_PCT = 10         # biggest single holder, excluding pools
+CHECK_MAX_INSIDER_PCT = 15      # supply held by wallets RugCheck flags as insiders
+CHECK_MAX_CREATOR_PCT = 10      # supply still held by the creator
+CHECK_MIN_LP_LOCKED_PCT = 80    # only applied on pools where LP can be locked (below)
+LP_RULE_DEXES = {"raydium", "orca", "meteora"}
+CHK_FIELDS = ["chk_top1", "chk_top10", "chk_insiders", "chk_creator", "chk_lp_locked", "chk_mint_open",
+              "chk_freeze_open", "chk_danger", "chk_score", "chk_holders", "chk_fails"]
+
+def _num(x):
+    if x is None or isinstance(x, bool):
+        return None
+    try:
+        return float(x)
+    except (ValueError, TypeError):
+        return None
+
+def fetch_rugcheck(mint):
+    try:
+        r = session.get(RUGCHECK_URL.format(mint=mint), timeout=15)
+        if r.status_code != 200:
+            log.info("RugCheck returned %s for %s", r.status_code, mint)
+            return None
+        data = r.json()
+        return data if isinstance(data, dict) else None
+    except Exception as e:
+        log.warning("RugCheck failed for %s: %s", mint, e)
+        return None
+
+def evaluate_checklist(report, pair):
+    """{"status": pass|fail|unknown, "fields": {...}, "fails": [...]}. Never raises."""
+    unknown = {"status": "unknown", "fields": {}, "fails": []}
+    if not isinstance(report, dict) or not report:
+        return unknown
+    try:
+        token = report.get("token") if isinstance(report.get("token"), dict) else {}
+        markets = [m_ for m_ in (report.get("markets") or []) if isinstance(m_, dict)]
+        pool_addrs = set()
+        for m_ in markets:
+            for k in ("pubkey", "liquidityA", "liquidityB", "mintLP"):
+                if m_.get(k):
+                    pool_addrs.add(str(m_[k]))
+        hs = []
+        for h in (report.get("topHolders") or []):
+            if not isinstance(h, dict):
+                continue
+            pct = _num(h.get("pct"))
+            if pct is None or h.get("isPool") or str(h.get("address", "")) in pool_addrs or str(h.get("owner", "")) in pool_addrs:
+                continue
+            hs.append((pct, bool(h.get("insider"))))
+        hs.sort(reverse=True)
+        top1 = hs[0][0] if hs else None
+        top10 = sum(p_ for p_, _ in hs[:10]) if hs else None
+        insiders = sum(p_ for p_, ins in hs if ins) if hs else None
+        supply, bal = _num(token.get("supply")), _num(report.get("creatorBalance"))
+        creator = 100.0 * bal / supply if (supply and supply > 0 and bal is not None) else None
+        lp_vals = [v for v in (_num((m_.get("lp") or {}).get("lpLockedPct")) for m_ in markets if isinstance(m_.get("lp"), dict)) if v is not None]
+        lp_locked = max(lp_vals) if lp_vals else _num(report.get("lpLockedPct"))
+        mint_open = (token.get("mintAuthority") not in (None, "")) if "mintAuthority" in token else None
+        freeze_open = (token.get("freezeAuthority") not in (None, "")) if "freezeAuthority" in token else None
+        danger = sum(1 for r_ in (report.get("risks") or []) if isinstance(r_, dict) and str(r_.get("level", "")).lower() == "danger")
+        score = _num(report.get("score_normalised"))
+        score = score if score is not None else _num(report.get("score"))
+        holders_n = _num(report.get("totalHolders"))
+
+        fails = []
+        if report.get("rugged") is True: fails.append("marked rugged")
+        if mint_open: fails.append("mint open")
+        if freeze_open: fails.append("freeze open")
+        if top10 is not None and top10 > CHECK_MAX_TOP10_PCT: fails.append(f"top10 {top10:.0f}%")
+        if top1 is not None and top1 > CHECK_MAX_TOP1_PCT: fails.append(f"top holder {top1:.0f}%")
+        if insiders is not None and insiders > CHECK_MAX_INSIDER_PCT: fails.append(f"insiders {insiders:.0f}%")
+        if creator is not None and creator > CHECK_MAX_CREATOR_PCT: fails.append(f"dev {creator:.0f}%")
+        if lp_locked is not None and str(pair.get("dexId", "")).lower() in LP_RULE_DEXES and lp_locked < CHECK_MIN_LP_LOCKED_PCT:
+            fails.append(f"LP locked {lp_locked:.0f}%")
+
+        def r1(v): return "" if v is None else round(v, 1)
+        fields = {"chk_top1": r1(top1), "chk_top10": r1(top10), "chk_insiders": r1(insiders), "chk_creator": r1(creator),
+                  "chk_lp_locked": r1(lp_locked), "chk_mint_open": "" if mint_open is None else int(mint_open),
+                  "chk_freeze_open": "" if freeze_open is None else int(freeze_open), "chk_danger": danger,
+                  "chk_score": r1(score), "chk_holders": r1(holders_n), "chk_fails": "; ".join(fails)}
+        have_data = any(v is not None for v in (top1, top10, insiders, creator, lp_locked, mint_open, freeze_open))
+        if not have_data:
+            return unknown
+        return {"status": "fail" if fails else "pass", "fields": fields, "fails": fails}
+    except Exception as e:
+        log.warning("Checklist evaluation failed: %s", e)
+        return unknown
+
+def checklist_line(chk):
+    if not chk:
+        return ""
+    if chk["status"] == "unknown":
+        return "⚪ <b>Checklist:</b> no holder data yet\n"
+    f = chk["fields"]
+    if chk["status"] == "fail":
+        return f"⚠️ <b>Checklist failed:</b> {html.escape(', '.join(chk['fails']))}\n"
+    bits = [f"top10 {f['chk_top10']}%" if f.get("chk_top10") != "" else None,
+            f"insiders {f['chk_insiders']}%" if f.get("chk_insiders") != "" else None,
+            f"dev {f['chk_creator']}%" if f.get("chk_creator") != "" else None]
+    return "✅ <b>Checklist passed</b> (" + ", ".join(b for b in bits if b) + ")\n"
+
+def run_checklist(cand):
+    return evaluate_checklist(fetch_rugcheck(cand["token"].get("tokenAddress")), cand["pair"])
+
+# ============================================================
 # MAIN
 # ============================================================
 
@@ -868,13 +995,13 @@ async def main():
     existing_rejected = read_csv_rows(REJECTED_FILE) or []
     rejected_keys = {(r.get("token_id"), r.get("reason")) for r in existing_rejected}
 
-    def log_reject(token, pair, token_id, reason, score=None):
+    def log_reject(token, pair, token_id, reason, score=None, extra=None):
         # Log each (token, reason) once, so the same dead token isn't re-logged every run.
         if (token_id, reason) in rejected_keys or len(new_rejects) >= MAX_NEW_REJECTS_PER_RUN:
             return
         rejected_keys.add((token_id, reason))
         new_rejects.append(make_reject_row(
-            token, pair, token_id, reason, safe_score(pair) if score is None else score
+            token, pair, token_id, reason, safe_score(pair) if score is None else score, extra
         ))
 
     try:
@@ -1017,6 +1144,23 @@ async def main():
                 if per_chain[ch] >= MAX_ALERTS_PER_CHAIN_PER_RUN:
                     stats["chain cap"] += 1
                     continue  # not marked seen, so it is reconsidered next run
+                if CHECKLIST_ENABLED and ch == "solana":
+                    if CHECKLIST_MODE == "filter" and (cand["token_id"], "failed checklist") in rejected_keys:
+                        continue  # already checked and failed; don't call RugCheck again
+                    if stats["checks"] >= MAX_CHECKS_PER_RUN:
+                        if CHECKLIST_MODE == "filter":
+                            continue  # check budget used up; reconsidered next run
+                    else:
+                        stats["checks"] += 1
+                        res = run_checklist(cand)
+                        cand["check"] = res
+                        stats["check " + res["status"]] += 1
+                        if CHECKLIST_MODE == "filter" and res["status"] == "fail":
+                            log_reject(cand["token"], cand["pair"], cand["token_id"], "failed checklist",
+                                       cand["score"], {"chk_fails": "; ".join(res["fails"])})
+                            continue
+                        if CHECKLIST_MODE == "filter" and res["status"] == "unknown":
+                            continue  # no report yet; try again next run
                 chosen.append(cand)
                 per_chain[ch] += 1
                 if len(chosen) >= MAX_ALERTS_PER_RUN:
@@ -1033,7 +1177,7 @@ async def main():
                 score = candidate["score"]
 
                 try:
-                    message = build_message(token, pair, candidate.get("tags"))
+                    message = build_message(token, pair, candidate.get("tags"), candidate.get("check"))
 
                     # 1. Telethon sends to the group (triggers Phanes).
                     destinations = 0
@@ -1054,7 +1198,7 @@ async def main():
                         tag_str = tags_to_text(candidate.get("tags"))
                         if tag_str:
                             stats["tagged"] += 1
-                        new_alerts.append(make_alert_row(token, pair, token_id, score, tag_str))
+                        new_alerts.append(make_alert_row(token, pair, token_id, score, tag_str, candidate.get("check")))
                         log.info("Alert sent: %s | score=%d | group=%d | dm=%s",
                                  token_id, score, destinations, dm_ok)
                     else:
@@ -1078,11 +1222,12 @@ async def main():
         ) or "none"
         log.info(
             "SUMMARY | profiles: %d | already seen: %d | no pair data: %d | not base token: %d | "
-            "lookup errors: %d | hard-filter rejects: [%s] | low score: %d | tier B: %d | accepted (tier A): %d | trend topics: %d | topic tokens: %d | gecko trending: %d | tagged: %d | "
+            "lookup errors: %d | hard-filter rejects: [%s] | low score: %d | tier B: %d | accepted (tier A): %d | trend topics: %d | topic tokens: %d | gecko trending: %d | tagged: %d | checks: %d (pass %d, fail %d, unknown %d) | "
             "group sends: %d | dm sends: %d | no delivery: %d",
             stats["profiles"], stats["already seen"], stats["no pair data"], stats["not base token"],
             stats["lookup error"], rejected, stats["low score"], stats["tier B"], len(candidates),
             stats["trend topics"], stats["topic tokens"], stats["gecko trending"], stats["tagged"],
+            stats["checks"], stats["check pass"], stats["check fail"], stats["check unknown"],
             stats["group sends"], stats["dm sends"], stats["no delivery"],
         )
         log.info("Run complete | alerts sent: %d | candidates: %d", sent, len(candidates))
@@ -1113,6 +1258,10 @@ async def main():
             "topic_tokens": stats["topic tokens"],
             "gecko_tokens": stats["gecko trending"],
             "tagged": stats["tagged"],
+            "checks": stats["checks"],
+            "check_pass": stats["check pass"],
+            "check_fail": stats["check fail"],
+            "check_unknown": stats["check unknown"],
         }
         save_tracking(new_alerts, new_rejects, run_row)
 
