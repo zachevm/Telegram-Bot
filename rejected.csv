@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h
-2026-11-15T19:30:21+00:00,solana:DockQT38ifhagGx95wfPjvW8qWrqJjdWapUv4oFDchip,solana,DockQT38ifhagGx95wfPjvW8qWrqJjdWapUv4oFDchip,chip,tier B,65,0.000008506,5312.01,29838.13,8504,0.29,684,983,-69.96,-69.96,2.479e-06,2.227e-06,2.22e-06
 2026-11-15T19:40:26+00:00,solana:7H2sHeLHyHR8jxENGmsqn7RxTkYZa4KwXvKYcoxBpump,solana,7H2sHeLHyHR8jxENGmsqn7RxTkYZa4KwXvKYcoxBpump,ANT,tier B,67,0.0001197,23476.11,77813.4,119682,0.41,2274,446,237,237,0.0001041,1.526e-06,1.363e-06
 2026-11-15T19:40:26+00:00,solana:AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump,solana,AS8ByXNzmtUqHDRshyUTxKeDuNkgNCWkRKWFUW3bpump,MEIMEI,tier B,72,0.00004489,14085.94,33076.47,44824,0.08,486,529,50.47,50.47,4.255e-06,2.075e-06,1.584e-06
 2026-11-15T19:40:27+00:00,ethereum:0x65245BAf7F125445d0a537F2fbE3Af4EA377e223,ethereum,0x65245BAf7F125445d0a537F2fbE3Af4EA377e223,Lucia,price change,70,0.00001440,8430.72,50457.11,14407,3.07,237,152,129,654,1.41e-05,3.005e-05,0.000194
@@ -5968,8 +5967,8 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T01:50:23+00:00,solana:8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump,solana,8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump,P=NIS,price change,90,0.001387,84435.47,2926416.75,1387218,1.25,33119,29653,385,5572,0.0005876,0.0004371,
 2026-12-05T02:10:24+00:00,solana:5Dq7hcoFSmptc9nqr2PcGqyrefawUUgeaRqeFzcwpump,solana,5Dq7hcoFSmptc9nqr2PcGqyrefawUUgeaRqeFzcwpump,QUANDOM,liquidity,50,0.000009873,,53394.44,9873.15,0.11,1271,852,123,123,2.048e-06,1.504e-06,
 2026-12-05T02:50:27+00:00,solana:AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz,solana,AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz,bro,price change,90,0.0003973,54414.78,2323950.33,397352,0.5,19413,17914,1023,1023,0.0002207,0.0002719,
-2026-12-05T03:00:25+00:00,solana:28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump,solana,28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump,QWOG,liquidity,45,0.00001801,,46073.18,18017.42,0.13,953,556,853,853,1.534e-06,,
-2026-12-05T03:00:25+00:00,solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump,solana,P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump,QESUS,price change,72,0.0005315,46439.02,524336.16,531565,0.35,4841,1706,645,645,1.118e-06,,
+2026-12-05T03:00:25+00:00,solana:28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump,solana,28UWMsvPhqeQ45yA58DdzaVN1jb8goQLDcuwXCLRpump,QWOG,liquidity,45,0.00001801,,46073.18,18017.42,0.13,953,556,853,853,1.534e-06,1.485e-06,
+2026-12-05T03:00:25+00:00,solana:P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump,solana,P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump,QESUS,price change,72,0.0005315,46439.02,524336.16,531565,0.35,4841,1706,645,645,1.118e-06,1.145e-06,
 2026-12-05T03:10:28+00:00,solana:3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump,solana,3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump,qSAFU,liquidity,45,0.00001047,,33844.47,10475.54,0.11,433,278,141,141,3.345e-06,,
 2026-12-05T03:10:28+00:00,solana:7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump,solana,7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump,sis,liquidity,35,,,,,0.59,757,465,,,NA,,
 2026-12-05T03:20:20+00:00,solana:Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump,solana,Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump,i=nu,liquidity,50,0.000004609,,53033.76,4609.51,0.2,1346,1025,118,118,6.117e-06,,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T08:10:22+00:00,solana:Gt4ua3r1NZVGGbKSsjFfh3PavVMjfNsVGKT7okjgpump,solana,Gt4ua3r1NZVGGbKSsjFfh3PavVMjfNsVGKT7okjgpump,SENDMAS,liquidity,40,0.000002684,,44406.6,2684.05,1.87,1561,9280,-67.03,65.43,,,
 2026-12-05T08:20:26+00:00,solana:iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump,solana,iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump,GHOSTLHQ,liquidity,45,0.000009353,,21113.67,9353.51,0.39,538,322,472,472,,,
 2026-12-05T08:40:20+00:00,solana:DJFeyiU3h5tXHgvSqhM5uWzBVrUPaMD17GaRHYhdAray,solana,DJFeyiU3h5tXHgvSqhM5uWzBVrUPaMD17GaRHYhdAray,PANGEA,liquidity,5,0.000004138,0.91,0.13,4138,0.12,0,5,-34.69,-34.69,,,
+2026-12-05T09:00:27+00:00,solana:89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump,solana,89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump,Erebor,liquidity,40,,,,,1.17,1004,622,132,76.22,,,
