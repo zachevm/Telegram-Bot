@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-15T20:20:19+00:00,solana:BDPm9gPHCRyo2qjcRrYPsXexmbRwuuHQZo2qhhYXpump,solana,BDPm9gPHCRyo2qjcRrYPsXexmbRwuuHQZo2qhhYXpump,ANT,liquidity,75,0.000001371,1430.93,369625.13,1360,1.57,9573,5702,-99.47,-96.15,1.379e-06,1.397e-06,1.593e-06,
 2026-11-15T20:30:23+00:00,solana:ff5rD21oxjMznMZbmXoJWrrhcZtJVJQ2vgjeDYbpump,solana,ff5rD21oxjMznMZbmXoJWrrhcZtJVJQ2vgjeDYbpump,CRIMECAT,liquidity,50,0.00001496,,72023.48,14969.44,0.12,1586,1134,276,276,7.494e-06,7.126e-06,6.087e-06,
 2026-11-15T20:30:23+00:00,solana:EwVUPKyysUxz1Ej2s6AczqqXjK8EwTNokCtvk38Xpump,solana,EwVUPKyysUxz1Ej2s6AczqqXjK8EwTNokCtvk38Xpump,GTA,tier B,72,0.0001112,22707.64,142808.25,111211,0.42,5627,860,223,223,0.0001282,1.418e-06,1.393e-06,
 2026-11-15T20:40:20+00:00,solana:CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump,solana,CnXTC8NutHZq2zaPqYz6bxuLYnq775EnvUBHjRqxpump,VICE,tier B,77,0.0001765,28927.76,138867.73,176475,0.38,2864,939,395,395,0.0001708,1.368e-06,1.327e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T13:00:26+00:00,solana:FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,solana,FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,Satoshi,liquidity,50,0.000007977,,63825.65,7977.77,0.21,1482,956,224,224,,,,
 2026-12-05T13:10:22+00:00,solana:Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,solana,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,BTCTO,liquidity,35,0.00001322,,15566.35,13223.47,,267,156,89.46,136,,,,
 2026-12-05T13:20:21+00:00,solana:EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump,solana,EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump,BadBunny,liquidity,25,0.000001226,1252.08,1.8,1225,69.42,0,2,,-1.93,,,,
+2026-12-05T13:50:19+00:00,solana:DNsam5CHe7kFrskkyjb9JP7SWF1njsudk8KmdEdqmoon,solana,DNsam5CHe7kFrskkyjb9JP7SWF1njsudk8KmdEdqmoon,TWTHRN,liquidity,40,0.00002131,0,23298.58,21319,11.96,210,71,,-34.13,,,,
