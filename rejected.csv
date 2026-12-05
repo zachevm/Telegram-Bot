@@ -5993,7 +5993,7 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T12:40:25+00:00,solana:55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars,solana,55kQE7ZNTxrGA6AW6rUGhYw2am2GTrb7UgLoi3mrmars,MARS,liquidity,55,0.0000005869,3780.96,6002.69,5870,1.67,143,79,16.03,530,3.482e-07,,,
 2026-12-05T12:50:22+00:00,solana:AiddcFzGPGDWhfJ7XXbrWZviBVbdaVJihwJtX7qrpump,solana,AiddcFzGPGDWhfJ7XXbrWZviBVbdaVJihwJtX7qrpump,GTAVI,liquidity,30,0.000001085,1112.26,11.79,1085,26.16,1,4,,-16.72,1.085e-06,,,
 2026-12-05T12:50:22+00:00,solana:DSdV6TmRaLDF13zCXwGWjWgBkUZ6j8KJ1o5PHcRqpWUr,solana,DSdV6TmRaLDF13zCXwGWjWgBkUZ6j8KJ1o5PHcRqpWUr,Bobo ,liquidity,40,0.00001478,,29855.26,14788.98,,476,309,53.94,480,1.115e-05,,,
-2026-12-05T13:00:26+00:00,solana:FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,solana,FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,Satoshi,liquidity,50,0.000007977,,63825.65,7977.77,0.21,1482,956,224,224,,,,
+2026-12-05T13:00:26+00:00,solana:FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,solana,FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump,Satoshi,liquidity,50,0.000007977,,63825.65,7977.77,0.21,1482,956,224,224,3.284e-06,,,
 2026-12-05T13:10:22+00:00,solana:Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,solana,Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump,BTCTO,liquidity,35,0.00001322,,15566.35,13223.47,,267,156,89.46,136,,,,
 2026-12-05T13:20:21+00:00,solana:EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump,solana,EXo1LjSkKMGhB4i1cN7FcLeiJhMNCAU255QGtaQapump,BadBunny,liquidity,25,0.000001226,1252.08,1.8,1225,69.42,0,2,,-1.93,,,,
 2026-12-05T13:50:19+00:00,solana:DNsam5CHe7kFrskkyjb9JP7SWF1njsudk8KmdEdqmoon,solana,DNsam5CHe7kFrskkyjb9JP7SWF1njsudk8KmdEdqmoon,TWTHRN,liquidity,40,0.00002131,0,23298.58,21319,11.96,210,71,,-34.13,,,,
