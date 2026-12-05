@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-15T21:50:20+00:00,solana:ANieheJhnqS9dazFvYkxQgpdKwakNt8J9rhfAFntpump,solana,ANieheJhnqS9dazFvYkxQgpdKwakNt8J9rhfAFntpump,67MAS,liquidity,25,0.00002128,,7926.72,21286.43,0.13,82,40,106,106,2.022e-06,2.022e-06,1.975e-06,
 2026-11-15T21:50:20+00:00,robinhood:0xa06C6B3D518B1Ed11caB00651bFAbaCBB20F5C4a,robinhood,0xa06C6B3D518B1Ed11caB00651bFAbaCBB20F5C4a,GC,liquidity,5,0.00002143,24.24,6.6,21433,0.65,0,2,-14.05,-14.05,9.63e-05,9.63e-05,3.85e-05,
 2026-11-15T21:50:20+00:00,solana:BttVUFnmPWjnGA9Tb8bEzCrpsWUfb7KCjiDc4pjEpump,solana,BttVUFnmPWjnGA9Tb8bEzCrpsWUfb7KCjiDc4pjEpump,MERTPOOH,liquidity,35,,,0,,0.27,346,266,,,NA,NA,NA,
 2026-11-15T21:50:20+00:00,ethereum:0x7E1a4043EE369F988B8b09F2b16f8F9275C63763,ethereum,0x7E1a4043EE369F988B8b09F2b16f8F9275C63763,HUSH,liquidity,15,0.00002046,55.16,21.1,20460,1.1,2,4,-16,-16,2.046e-05,2.046e-05,3.05e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-05T16:00:27+00:00,solana:GGpLrASVZCRW51U1bkQ5mw7bKY3Xx4Ue3SyrYoZgpump,solana,GGpLrASVZCRW51U1bkQ5mw7bKY3Xx4Ue3SyrYoZgpump,StarkFun,liquidity,30,,,,,0.19,137,95,,,,,,
 2026-12-05T16:10:21+00:00,solana:6eXunNm5BNNjBTEzbFpQiC2UFwyztB4raMRGJvEtpump,solana,6eXunNm5BNNjBTEzbFpQiC2UFwyztB4raMRGJvEtpump,MANGIONE,liquidity,25,0.000001581,,1932.61,1581.66,0.12,28,20,-13.55,-13.55,,,,
 2026-12-05T16:30:26+00:00,solana:iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe,solana,iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe,DOE,liquidity,45,0.00001144,,32265.38,11440.84,0.17,767,433,602,602,,,,
+2026-12-05T16:40:21+00:00,solana:DBExmgQ2Dw51WYe3QEyFN8Xsm7oSqnqYvmbgP3Gemoon,solana,DBExmgQ2Dw51WYe3QEyFN8Xsm7oSqnqYvmbgP3Gemoon,Mistwst,liquidity,40,0.02361,0,17778.72,23614820,13.11,222,59,,-27.96,,,,
