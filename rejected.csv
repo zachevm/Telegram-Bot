@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T05:00:18+00:00,solana:xujVGC17eroJtvjLAn3esEztmkDm5bQgJ3KaXnrGQvz,solana,xujVGC17eroJtvjLAn3esEztmkDm5bQgJ3KaXnrGQvz,AOC,liquidity,45,0.000009286,,42155.05,9286.31,0.2,865,616,243,243,2.071e-06,2.039e-06,2.044e-06,
-2026-11-16T05:00:18+00:00,solana:HgCCGENWsZnTfHcdvX6mguGHeJxWdEbuUcBdXmFepump,solana,HgCCGENWsZnTfHcdvX6mguGHeJxWdEbuUcBdXmFepump,Marvin,liquidity,65,0.000007400,4886.29,86540.65,7046,0.91,1733,1430,-75.83,-75.83,2.776e-06,2.125e-06,1.513e-06,
 2026-11-16T05:10:16+00:00,solana:371DtDssdqV515HDL9WqHcn291M5b6gV7Najka58pump,solana,371DtDssdqV515HDL9WqHcn291M5b6gV7Najka58pump,DogePad,liquidity,45,0.00001411,,54237.95,14115.06,0.24,1366,695,97.95,97.95,3.068e-06,2.331e-06,2.535e-06,
 2026-11-16T05:10:16+00:00,solana:A52NDZvSVp7QfYzLvX3BhYrxzidq4nbYainVZwpApump,solana,A52NDZvSVp7QfYzLvX3BhYrxzidq4nbYainVZwpApump,AudaCity,liquidity,50,0.00001206,,64360.42,12063.88,0.22,995,862,247,247,4.475e-06,4.159e-06,3.097e-06,
 2026-11-16T05:10:16+00:00,solana:D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump,solana,D1LWAKzbZ7W1ZQjbuJEo7WeCEbgnWfzTVSgYsnn2pump,PASSED,liquidity,70,0.000001460,1506.43,259248.17,1446,0.76,8679,8186,-95.53,-95.53,1.326e-06,1.323e-06,1.324e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-06T09:50:23+00:00,ethereum:0x96A205C4Be0b16Dc3EBAC82EBdDcCb82fdD661CC,ethereum,0x96A205C4Be0b16Dc3EBAC82EBdDcCb82fdD661CC,Pinu,liquidity,70,0.000001418,1435.86,348927.61,1418,3.41,897,305,-99.56,-4.74,,,,
 2026-12-06T10:00:23+00:00,solana:8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump,solana,8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump,RIZZMAS3,liquidity,50,0.00001954,,50902.7,19544.25,0.14,1084,663,878,878,,,,
 2026-12-06T10:00:23+00:00,solana:EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump,solana,EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump,SI,liquidity,70,0.000001179,1229.64,152384.82,1179,0.44,2801,1646,-95.18,-95.18,,,,
+2026-12-06T10:10:19+00:00,solana:8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump,solana,8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump,SENDMAS,liquidity,45,0.00001599,,53212.73,15998.61,0.95,2170,8317,868,868,,,,
+2026-12-06T10:10:19+00:00,solana:7TMoUAPsi3Zzn1XViWvCLoRhLhii5bf8nDkZJUdFpump,solana,7TMoUAPsi3Zzn1XViWvCLoRhLhii5bf8nDkZJUdFpump,フレア号,liquidity,45,0.00001008,,28747.04,10089.31,0.12,766,445,241,241,,,,
