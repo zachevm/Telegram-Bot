@@ -1,5 +1,4 @@
 time,profiles,already_seen,no_pair_data,not_base_token,lookup_errors,rej_liquidity,rej_trades,rej_sells,rej_no_age,rej_age,rej_price_change,rej_bad_data,low_score,accepted,alerts_sent,group_sends,dm_sends,no_delivery,session_failed,tracking_calls,tier_b,trend_topics,topic_tokens,gecko_tokens,tagged,checks,check_pass,check_fail,check_unknown
-2026-11-01T19:50:19+00:00,30,1,2,0,0,15,1,0,0,0,1,0,0,0,0,0,0,0,0,3,10,,,,,,,,
 2026-11-01T20:00:18+00:00,30,1,0,0,0,17,1,0,0,0,1,0,0,0,0,0,0,0,0,2,10,,,,,,,,
 2026-11-01T20:10:17+00:00,30,1,0,0,0,16,1,0,0,0,1,0,0,0,0,0,0,0,0,5,11,,,,,,,,
 2026-11-01T20:20:22+00:00,30,0,0,0,0,16,1,0,0,0,2,0,0,0,0,0,0,0,0,2,11,,,,,,,,
@@ -4999,3 +4998,4 @@ time,profiles,already_seen,no_pair_data,not_base_token,lookup_errors,rej_liquidi
 2026-12-06T15:50:28+00:00,30,7,2,0,0,7,0,0,0,1,4,0,0,1,1,1,1,0,0,9,8,10,0,75,0,1,1,0,0
 2026-12-06T16:00:27+00:00,30,8,2,0,0,8,0,0,0,1,4,0,0,1,1,1,1,0,0,7,6,10,0,74,0,1,1,0,0
 2026-12-06T16:10:26+00:00,30,9,2,0,0,8,0,0,0,1,5,0,0,0,0,0,0,0,0,7,5,10,0,74,0,0,0,0,0
+2026-12-06T16:21:05+00:00,30,7,1,0,0,11,0,0,0,1,4,0,0,2,2,2,2,0,0,8,4,10,0,75,0,2,2,0,0
