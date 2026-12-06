@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T14:00:20+00:00,solana:4rip7LeGrTfA8WwXUQYvuXc41YwsVhzHb5bRXhbupump,solana,4rip7LeGrTfA8WwXUQYvuXc41YwsVhzHb5bRXhbupump,Stumpy,tier B,72,0.00003108,11398.3,25430.19,31037,0.06,366,325,9.37,9.37,3.299e-06,1.555e-06,1.593e-06,
 2026-11-16T14:00:20+00:00,ethereum:0xD9F1cE3a7E7ff463348E0A57C01e1ccB8B87Fb78,ethereum,0xD9F1cE3a7E7ff463348E0A57C01e1ccB8B87Fb78,rockstar,tier B,45,0.000006946,5274.64,5585.64,6946,0.66,75,22,259,259,1.924e-06,1.924e-06,1.924e-06,
 2026-11-16T14:10:23+00:00,solana:HFmQFi7w5WqdMfRrBob35WhZ5baEeRTzFhPgkkSTpump,solana,HFmQFi7w5WqdMfRrBob35WhZ5baEeRTzFhPgkkSTpump,TRUMPEDO,liquidity,65,0.000002871,2588.37,55368.95,2869,0.2,1032,1123,-90.49,-90.49,1.805e-06,1.912e-06,2.333e-06,
 2026-11-16T14:10:23+00:00,ethereum:0xD9F1cE3a7E7ff463348E0A57C01e1ccB8B87Fb78,ethereum,0xD9F1cE3a7E7ff463348E0A57C01e1ccB8B87Fb78,rockstar,price change,50,0.00001770,9493.86,11165.98,17703,0.83,102,35,815,815,1.924e-06,1.924e-06,1.924e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-06T21:20:26+00:00,solana:6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump,solana,6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump,SLOP,liquidity,50,0.00001435,,64882.97,14352.46,0.09,1160,702,150,150,,,,
 2026-12-06T21:20:26+00:00,robinhood:0x1BdE47E2F09E4D144634b428EEA26C20f09996DA,robinhood,0x1BdE47E2F09E4D144634b428EEA26C20f09996DA,SQNT,other chain,50,0.000005749,5050.43,3141.67,5750,2.06,51,18,28.81,130,,,,
 2026-12-06T21:40:28+00:00,solana:DUCPscaDNUFL6XFFDQPjv5p1uBHyAdnsv9mg7Ti1pump,solana,DUCPscaDNUFL6XFFDQPjv5p1uBHyAdnsv9mg7Ti1pump,POPE,liquidity,20,0.000001644,,14.52,1644.83,16.04,2,2,,-0.82,,,,
+2026-12-06T21:50:18+00:00,solana:4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump,solana,4DpbLrG2pZzU9gyy1o8thNU6W1qmcrZpPjVxBcegpump,SI,price change,65,0.00002567,9627.19,32184.9,25672,82.69,699,579,223,707,,,,
