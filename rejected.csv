@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T06:30:15+00:00,solana:7KpFhZkvD2ikUVh2hGL7HJb78rNdvE267zjQhMcMpump,solana,7KpFhZkvD2ikUVh2hGL7HJb78rNdvE267zjQhMcMpump,STOCKODILE,liquidity,30,,,0,,0.16,219,172,,,NA,NA,NA,
 2026-11-16T06:30:15+00:00,solana:FUrKeKgxQibFv3s6vGLZaYsUPFVY3Sj3YZtc3ApMpump,solana,FUrKeKgxQibFv3s6vGLZaYsUPFVY3Sj3YZtc3ApMpump,GATSBY,liquidity,45,0.00001110,,16573.57,11102.44,0.4,327,217,427,427,1.995e-06,1.998e-06,2.015e-06,
 2026-11-16T06:30:15+00:00,solana:8ehHaMNXcYM6HgU7nyebg15p61k4SFr9C8B7sguZpump,solana,8ehHaMNXcYM6HgU7nyebg15p61k4SFr9C8B7sguZpump,PUP,liquidity,45,0.000004421,,20261.42,4421.41,0.19,327,267,73.7,73.7,2.034e-06,2.037e-06,2.037e-06,
 2026-11-16T06:40:19+00:00,solana:EJvUBkKf4HKKy7m1xrSQfk6yLH2U8dsR1adREbkNpump,solana,EJvUBkKf4HKKy7m1xrSQfk6yLH2U8dsR1adREbkNpump,Percy,tier B,72,0.00002902,11027.86,39352.51,28975,0.08,936,648,1.11,1.11,4.396e-05,8.688e-06,5.268e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-06T11:50:22+00:00,solana:3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump,solana,3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump,Fridge,liquidity,45,0.000004053,,36367.12,4053.4,0.19,950,728,-12.13,-12.13,,,,
 2026-12-06T11:50:22+00:00,elysium:0x5408cE4192694c462F6Ed7309Ca9c083aDb6Dee3,elysium,0x5408cE4192694c462F6Ed7309Ca9c083aDb6Dee3,SPINOR,age,57,0.00001710,13020.38,11660,17086,168.02,109,68,-1.53,122,,,,
 2026-12-06T12:00:26+00:00,elysium:0x5db65668ccF2B92ca7A1DEbe05BBf2B1F8054512,elysium,0x5db65668ccF2B92ca7A1DEbe05BBf2B1F8054512,AENAOS,liquidity,40,0.000004752,4434.03,3520.69,4752,0.56,55,21,65.95,65.95,,,,
+2026-12-06T12:10:19+00:00,solana:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump,solana,2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump,Blip,liquidity,40,0.00001245,,27931.81,12450.95,0.66,611,307,337,337,,,,
