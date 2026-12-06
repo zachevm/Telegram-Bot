@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T11:30:24+00:00,solana:31oSXL3qXrxJCXbWSxfcSHvJQrDfvnHwVPinF6Fmpump,solana,31oSXL3qXrxJCXbWSxfcSHvJQrDfvnHwVPinF6Fmpump,Bandits,liquidity,50,0.000003067,,62002.28,3067.04,0.15,994,915,19.23,19.23,2.194e-06,2.402e-06,2.036e-06,
-2026-11-16T11:30:25+00:00,solana:3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH,solana,3CacZc651RHTRk9weLRhoPCqADoqqEfgHTsyemRiFHzH,FIBDIP,tier B,57,0.00003189,11437.6,4382.21,31852,0.02,83,45,5.95,5.95,2.072e-06,1.773e-06,1.724e-06,
 2026-11-16T11:40:20+00:00,solana:77dguxhj7uv2k2Rk2WAK64Repa8DkrzSGsyQRaNQpump,solana,77dguxhj7uv2k2Rk2WAK64Repa8DkrzSGsyQRaNQpump,AudaCity,liquidity,50,0.00001217,,34282.44,12177.81,8.37,402,317,61.74,250,1.143e-05,8.666e-06,3.984e-06,
 2026-11-16T11:50:20+00:00,solana:32Ec3VXt5yxK4XsTVhRF9oPrhj6xZJrDtsRychXTpump,solana,32Ec3VXt5yxK4XsTVhRF9oPrhj6xZJrDtsRychXTpump,SNUT,liquidity,40,0.00001847,,19732.02,18477.36,0.13,256,143,407,407,3.259e-06,4.19e-06,3.459e-06,
 2026-11-16T11:50:20+00:00,solana:RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump,solana,RDBH77f3ZvW6P7NVhV9CuZqrCXVTVoNRahbM9Ynpump,GOSSIP,tier B,72,0.00004281,13672.86,22927.45,42773,0.03,422,290,48.62,48.62,7.873e-06,6.253e-06,2.344e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-06T18:00:23+00:00,solana:FwSpEEsztSpncGJHDYHamtaYzYryy6X255awNsqZpump,solana,FwSpEEsztSpncGJHDYHamtaYzYryy6X255awNsqZpump,BOTTOM,liquidity,50,0.000004818,,24312.79,4818.78,39.64,574,379,24.33,106,,,,
 2026-12-06T18:00:23+00:00,elysium:0x2550712F54d20D8f97BB7d5754b03d429B098Ee3,elysium,0x2550712F54d20D8f97BB7d5754b03d429B098Ee3,MONPERP,liquidity,55,0.000004375,4142.68,8684.8,4375,1.48,135,74,-40.27,52.19,,,,
 2026-12-06T18:10:21+00:00,solana:7Z1GkBJk2Ex5pWx32DqQHHtjeVJNANrkE9HnB94iB9fq,solana,7Z1GkBJk2Ex5pWx32DqQHHtjeVJNANrkE9HnB94iB9fq,BF,liquidity,20,0.000001761,,36.88,1761.58,0.09,49,16,1.47,1.47,,,,
+2026-12-06T18:30:22+00:00,solana:AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump,solana,AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump,SOLARK,liquidity,35,,,,,1.19,272,224,,,,,,
+2026-12-06T18:30:22+00:00,solana:7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump,solana,7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump,PushCoin,liquidity,70,0.000001236,1303.42,512550.95,1236,0.37,2160,2233,-98.56,-98.56,,,,
