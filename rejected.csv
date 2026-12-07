@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T18:40:17+00:00,solana:Gg5aWvfucyMwihDzyfCEaLgyeeNE2dkob2LTwWfHpump,solana,Gg5aWvfucyMwihDzyfCEaLgyeeNE2dkob2LTwWfHpump,ETF,price change,82,0.0002135,32709.16,476421.63,212009,0.65,2235,1479,587,587,0.0002549,0.0002392,6.265e-06,
 2026-11-16T18:40:18+00:00,solana:BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump,solana,BEivETeJfF2tLkuTc5dNMcpMH6vGGcwtZchw1J3vpump,MAYA,liquidity,70,0.000001415,1478.48,530670.17,1412,0.92,14147,8371,-96.4,-96.4,1.404e-06,1.414e-06,1.4e-06,
 2026-11-16T18:50:22+00:00,solana:BRf3SXRk8BdXmBZDJfKyEhbYmqBVf8843ctEMcD4pump,solana,BRf3SXRk8BdXmBZDJfKyEhbYmqBVf8843ctEMcD4pump,COGE,tier B,77,0.0001175,23151.55,67476.29,115614,0.97,1128,728,292,292,0.0001781,0.000199,5.101e-05,
 2026-11-16T18:50:22+00:00,solana:9JhLJEQqrHsGgYHtjaaAQ1eNkp1c8p5cKwZMBc1Wpump,solana,9JhLJEQqrHsGgYHtjaaAQ1eNkp1c8p5cKwZMBc1Wpump,Titcoin,tier B,57,0.00003626,10699.91,3989.12,35194,0.9,32,33,58.54,58.54,3.018e-05,2.62e-05,2.337e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T11:20:22+00:00,base:0xD51840892815CB6FF1379b33FBAB2dda8bb56241,base,0xD51840892815CB6FF1379b33FBAB2dda8bb56241,QBTEST,liquidity,10,0.0009933,1.19,,99,8.56,0,2,,-0.33,,,,
 2026-12-07T11:20:22+00:00,solana:81SkoczVLTLrdxjbJGA6Edjuj6wwbQ11DXMgfYVhpump,solana,81SkoczVLTLrdxjbJGA6Edjuj6wwbQ11DXMgfYVhpump,WIKIPEDIA,liquidity,50,0.000007917,,72326.6,7917.14,0.35,1719,1185,247,247,,,,
 2026-12-07T11:20:22+00:00,solana:5ZSJWBukM4Syfk55WXt7eSGCDp5Q1Yt1SZVF27LBpump,solana,5ZSJWBukM4Syfk55WXt7eSGCDp5Q1Yt1SZVF27LBpump,Catcoin,liquidity,45,0.000007462,,30571.06,7462.13,0.16,646,397,86.69,86.69,,,,
+2026-12-07T11:40:23+00:00,solana:HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q,solana,HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q,Bobo,liquidity,45,0.00001440,,38853.34,14406.3,0.11,820,510,269,269,,,,
