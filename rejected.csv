@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T18:00:20+00:00,solana:7QA9qofMpX6waip4fzVd74zKgJEMjBuEUddJtkj2CAmC,solana,7QA9qofMpX6waip4fzVd74zKgJEMjBuEUddJtkj2CAmC,RINGPIECE,liquidity,45,0.00001100,,13469.21,11004.48,5.94,155,92,16.71,496,6.979e-06,6.221e-06,7.985e-06,
 2026-11-16T18:00:20+00:00,solana:GQjTPFGvSwJbLc3Qc5iW7aFbQhhxZicqWJWno46spump,solana,GQjTPFGvSwJbLc3Qc5iW7aFbQhhxZicqWJWno46spump,COGE,tier B,82,0.0001071,24092.94,200960.7,107101,0.17,3001,2372,261,261,9.818e-06,9.14e-06,5.206e-06,
 2026-11-16T18:00:20+00:00,solana:27wf8Mh7PFdy4Vr1VqUCc5K6DCp23H3FyqsK3Ymjpump,solana,27wf8Mh7PFdy4Vr1VqUCc5K6DCp23H3FyqsK3Ymjpump,mINUte,liquidity,45,0.00001482,,49719.78,14823.17,0.22,732,540,521,521,3.887e-06,2.306e-06,2.227e-06,
 2026-11-16T18:00:20+00:00,ethereum:0xB748D979703C5738D9E22c61852BbC1f35C6473D,ethereum,0xB748D979703C5738D9E22c61852BbC1f35C6473D,rockstar,liquidity,65,0.000004680,4020.23,73008.31,4681,1.71,259,142,-93.15,139,1.846e-06,1.846e-06,1.864e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T08:00:25+00:00,solana:5gqVFmsGPq9kEg4hcJsuLsVxoh4zkvUA6NLVBuZGpump,solana,5gqVFmsGPq9kEg4hcJsuLsVxoh4zkvUA6NLVBuZGpump,Singular,liquidity,30,0.000000003621,,362.12,3.62,10.84,83,88,,-99.79,,,,
 2026-12-07T08:00:25+00:00,solana:EmJmaU53n2adGAWiA4CWsp4mxmsUG5BM8sbwp239pump,solana,EmJmaU53n2adGAWiA4CWsp4mxmsUG5BM8sbwp239pump,Inucoin,liquidity,45,0.00001175,,30406.31,11752.46,0.09,697,828,215,215,,,,
 2026-12-07T08:10:24+00:00,solana:FxvGyx9dNJE5xqseS9cSRsxd85gNyRScavN7yVCpump,solana,FxvGyx9dNJE5xqseS9cSRsxd85gNyRScavN7yVCpump,STARKWARE,liquidity,30,,,,,12.29,104,72,,,,,,
+2026-12-07T08:20:22+00:00,elysium:0x5e044fF27b434df2F8c5cAbd898321b255525B29,elysium,0x5e044fF27b434df2F8c5cAbd898321b255525B29,ECHO,price change,82,0.00004110,18178.71,71488.79,40682,3.5,719,393,140,576,,,,
