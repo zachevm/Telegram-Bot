@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T23:00:20+00:00,solana:ZxRuXdtvsu3MzRgMux55V3LRgwCCcH3xo9YSrJKpump,solana,ZxRuXdtvsu3MzRgMux55V3LRgwCCcH3xo9YSrJKpump,goldie,liquidity,50,0.00003111,,64268.42,31116.37,0.72,1257,756,769,769,5.122e-05,1.626e-05,4.939e-06,
 2026-11-16T23:10:19+00:00,solana:D2uhMKwe4uLc7mhN4PKgwNPziLnrtYgz8V3j9ee5pump,solana,D2uhMKwe4uLc7mhN4PKgwNPziLnrtYgz8V3j9ee5pump,Debu,tier B,82,0.0001150,24465.48,477762.7,111713,0.81,6813,5071,77.69,77.69,5.862e-05,2.066e-05,3.123e-05,
 2026-11-16T23:10:19+00:00,solana:6roAknzgm98JHcUjqhEPeExfm3RejqKsGnXd53tMpump,solana,6roAknzgm98JHcUjqhEPeExfm3RejqKsGnXd53tMpump,LUCIA,price change,77,0.0003076,38746.33,242362.86,307585,0.15,3467,903,677,677,1.6e-06,1.322e-06,1.328e-06,
 2026-11-16T23:10:19+00:00,solana:HR9QrcYYsiHzmPhLpdGYn3uduEkoCcZR9HN2xwxRpump,solana,HR9QrcYYsiHzmPhLpdGYn3uduEkoCcZR9HN2xwxRpump,lulu,tier B,65,0.00001794,8549.55,39250.12,17919,0.2,584,515,-47.12,-47.12,9.186e-06,9.135e-06,7.929e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T19:44:53+00:00,elysium:0x0Af06312b76c5fe78a48C612734a76586665436D,elysium,0x0Af06312b76c5fe78a48C612734a76586665436D,PERPLAY,liquidity,55,0.000005410,4836.76,26600.85,5410,0.38,234,207,36.77,36.77,,,,
 2026-12-07T19:44:53+00:00,solana:5zwnNZFPyVJCskVNN91qSmX56ghSbZejgUFRnpBGpump,solana,5zwnNZFPyVJCskVNN91qSmX56ghSbZejgUFRnpBGpump,CORNIQ,liquidity,45,0.000002135,,37431.15,2135.78,0.55,570,481,20.74,20.74,,,,
 2026-12-07T19:44:53+00:00,starknet:0x051a4598bd3005974026567a8b03b43964bf4b5ad2e389f6c4bfb81d17714c15,starknet,0x051a4598bd3005974026567a8b03b43964bf4b5ad2e389f6c4bfb81d17714c15,ETP,liquidity,10,0.00001989,197.73,5.49,19892,2.02,0,2,-5.86,-5.86,,,,
+2026-12-07T19:49:32+00:00,solana:7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech,solana,7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech,TECH,price change,82,0.0001049,23093.76,188328.12,104993,0.29,1258,1087,4571,4571,,,,
