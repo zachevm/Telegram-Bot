@@ -1,8 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T18:00:20+00:00,solana:27wf8Mh7PFdy4Vr1VqUCc5K6DCp23H3FyqsK3Ymjpump,solana,27wf8Mh7PFdy4Vr1VqUCc5K6DCp23H3FyqsK3Ymjpump,mINUte,liquidity,45,0.00001482,,49719.78,14823.17,0.22,732,540,521,521,3.887e-06,2.306e-06,2.227e-06,
-2026-11-16T18:00:20+00:00,ethereum:0xB748D979703C5738D9E22c61852BbC1f35C6473D,ethereum,0xB748D979703C5738D9E22c61852BbC1f35C6473D,rockstar,liquidity,65,0.000004680,4020.23,73008.31,4681,1.71,259,142,-93.15,139,1.846e-06,1.846e-06,1.864e-06,
-2026-11-16T18:10:19+00:00,solana:Gg5aWvfucyMwihDzyfCEaLgyeeNE2dkob2LTwWfHpump,solana,Gg5aWvfucyMwihDzyfCEaLgyeeNE2dkob2LTwWfHpump,ETF,tier B,82,0.0001648,30039.79,325784.56,164893,0.16,1324,886,431,431,0.000232,0.0002198,6.18e-06,
-2026-11-16T18:10:19+00:00,solana:23GBezAJzK8fJNZzgA5LWLyz2WxDNTBfMKtgTQNPpump,solana,23GBezAJzK8fJNZzgA5LWLyz2WxDNTBfMKtgTQNPpump,COGE,tier B,82,0.00003817,13229.77,202830.98,38106,0.15,2972,2368,28.58,28.58,1.184e-05,3.175e-06,1.954e-06,
 2026-11-16T18:10:19+00:00,solana:FVugTPW5CG2gvGthnaeDhJyBdwdQqcuzgFEFEAfhpump,solana,FVugTPW5CG2gvGthnaeDhJyBdwdQqcuzgFEFEAfhpump,EPIC,liquidity,45,0.000009864,,17586.4,9864.85,0.19,302,379,377,377,2.002e-05,2.086e-06,1.495e-06,
 2026-11-16T18:10:19+00:00,solana:FhGHZixq2fGzd3XZjf8rvM3bjKmezZK38mcaDkvgwuay,solana,FhGHZixq2fGzd3XZjf8rvM3bjKmezZK38mcaDkvgwuay,MERT,liquidity,30,,,0,,19.33,296,150,,,NA,NA,0.0001069,
 2026-11-16T18:10:19+00:00,solana:2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump,solana,2hg559PqkbnfaprUE3V5dSFAaDNjURnmvGs79kqepump,GTAHUB,liquidity,70,0.000001321,1372.82,211747.11,1321,0.54,3675,3911,-95.97,-95.97,1.311e-06,1.304e-06,1.304e-06,
@@ -5999,3 +5995,7 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T08:10:24+00:00,solana:FxvGyx9dNJE5xqseS9cSRsxd85gNyRScavN7yVCpump,solana,FxvGyx9dNJE5xqseS9cSRsxd85gNyRScavN7yVCpump,STARKWARE,liquidity,30,,,,,12.29,104,72,,,,,,
 2026-12-07T08:20:22+00:00,elysium:0x5e044fF27b434df2F8c5cAbd898321b255525B29,elysium,0x5e044fF27b434df2F8c5cAbd898321b255525B29,ECHO,price change,82,0.00004110,18178.71,71488.79,40682,3.5,719,393,140,576,,,,
 2026-12-07T08:30:26+00:00,solana:67UCpkUzLWWNCnGxiio5PYZ8VNstDVojBTtJrtTXjray,solana,67UCpkUzLWWNCnGxiio5PYZ8VNstDVojBTtJrtTXjray,FARADAY,liquidity,5,0.000005056,1.16,0.04,5056,0.22,0,2,-8.01,-8.01,,,,
+2026-12-07T09:00:22+00:00,solana:Ak9y5XKWjgpA9K2tLWrqoBx3Yg5XtPgzhEJSytwGpump,solana,Ak9y5XKWjgpA9K2tLWrqoBx3Yg5XtPgzhEJSytwGpump,SPIDERMAN,liquidity,50,0.000006852,1687.16,2404.87,6666,57.65,60,41,,-27.53,,,,
+2026-12-07T09:00:22+00:00,solana:2Vid56aKUzZQGiqLxC4Bhdtc8FEceFbcDZcoor2dpump,solana,2Vid56aKUzZQGiqLxC4Bhdtc8FEceFbcDZcoor2dpump,SRABBIT,liquidity,25,0.000001717,,47.02,1717.8,6.39,13,9,,-0.73,,,,
+2026-12-07T09:00:22+00:00,solana:8y3dcn7x5rmEeWqkzDpwxUeCarrm2exVqS4ojzy5dcYz,solana,8y3dcn7x5rmEeWqkzDpwxUeCarrm2exVqS4ojzy5dcYz,MFTSG,liquidity,10,0.003640,30.69,0.92,91022,25.64,0,1,,,,,,
+2026-12-07T09:00:22+00:00,solana:CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump,solana,CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump,Shrek,liquidity,50,0.00001282,,84655.04,12820.87,0.81,1626,1103,511,511,,,,
