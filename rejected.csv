@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T17:50:17+00:00,solana:4Mz1Fy65difgJE5zFaTpo82vqNqHsxMpQr9aaC9JoGGQ,solana,4Mz1Fy65difgJE5zFaTpo82vqNqHsxMpQr9aaC9JoGGQ,MooManao,liquidity,70,0.000007428,4988.4,278923.82,6846,0.85,3841,3438,-73.14,-73.14,5.311e-06,4.777e-06,3.345e-06,
 2026-11-16T18:00:20+00:00,solana:CRWzz3AVWhD4rAuJhbkFTbSVryjxaobeAmaxQtHspump,solana,CRWzz3AVWhD4rAuJhbkFTbSVryjxaobeAmaxQtHspump,worthly,liquidity,25,0.000004039,,2186.97,4039.2,0.07,44,20,89.43,89.43,2.673e-06,2.206e-06,2.045e-06,
 2026-11-16T18:00:20+00:00,solana:C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump,solana,C14YbyFXqSvhhcj3NdFvgaqQGPo9W5YhWpWXynCQpump,DUST,tier B,72,0.00002872,10881.93,24001.29,28702,0.21,391,451,-2.83,-2.83,1.037e-05,1.577e-06,1.555e-06,
 2026-11-16T18:00:20+00:00,solana:41rcvc2JymJAuQWY1rfx5XStrLdN1EMfSL8k3qq4pump,solana,41rcvc2JymJAuQWY1rfx5XStrLdN1EMfSL8k3qq4pump,GTA,liquidity,45,0.000009986,,23476.6,9986.21,0.31,308,209,123,123,1.291e-05,1.147e-05,1.374e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T07:10:21+00:00,solana:AVJXrWoM3pZXB5kh9iJqTFLfcE1pwiEUuEGG6mnapump,solana,AVJXrWoM3pZXB5kh9iJqTFLfcE1pwiEUuEGG6mnapump,QUEEN,liquidity,50,0.000007788,,59338.4,7788.79,0.23,1063,662,143,143,,,,
 2026-12-07T07:20:29+00:00,solana:HgSmnef7nPS4ayhM3KHbLsHynkUxjUNx98FHCySApump,solana,HgSmnef7nPS4ayhM3KHbLsHynkUxjUNx98FHCySApump,QUARTZ,liquidity,35,0.000003050,,21324.12,3050.23,0.21,445,2488,35.89,35.89,,,,
 2026-12-07T07:20:29+00:00,elysium:0x7BDcA528A1bC0993135497046ec6694c62634107,elysium,0x7BDcA528A1bC0993135497046ec6694c62634107,QC,liquidity,65,0.000005008,4640.07,43365.39,5008,3.92,468,317,-23.16,72.67,,,,
+2026-12-07T07:30:28+00:00,solana:W7ujtgoZaAD6DeWEmjxC1yYYoXVrcDjBJe9W3Jtpump,solana,W7ujtgoZaAD6DeWEmjxC1yYYoXVrcDjBJe9W3Jtpump,WMO,liquidity,25,0.000002674,,116.89,2674.45,18.19,15,11,,55.25,,,,
