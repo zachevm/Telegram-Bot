@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-16T22:10:16+00:00,solana:8WbGtXbT4vSbdjtbZJRuXKaxzXcnrJKzZy8s59Lgpump,solana,8WbGtXbT4vSbdjtbZJRuXKaxzXcnrJKzZy8s59Lgpump,Wanted,liquidity,55,0.00001458,,119633.02,14582.62,0.21,1667,1898,392,392,3.211e-06,2.945e-06,2.517e-06,
 2026-11-16T22:10:16+00:00,solana:xXx8yi7XbTU8umLusE1yivoVJrHhXwssjm4952iLbie,solana,xXx8yi7XbTU8umLusE1yivoVJrHhXwssjm4952iLbie,FLOOR,price change,70,0.00001492,9016.82,23583.92,14922,2.62,351,214,639,539,1.036e-05,2.73e-05,7.124e-06,
 2026-11-16T22:20:20+00:00,solana:GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump,solana,GyrDd2ktGRK5Cf13T5AUSJNLBLphDVXXvt7vxWVJpump,WASTED,tier B,77,0.0002144,32272.58,133853.45,214349,0.17,1210,374,495,495,1.331e-06,1.334e-06,1.365e-06,
 2026-11-16T22:20:20+00:00,solana:BC9bNnfUdqt2u9BfbrHgbUqRLdP52Mx7Ds9sseMunrdm,solana,BC9bNnfUdqt2u9BfbrHgbUqRLdP52Mx7Ds9sseMunrdm,Splash,tier B,60,0.00003048,8675.05,6206.48,29760,1.01,166,160,35.34,36.09,2.395e-05,2.498e-05,1.547e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-07T18:30:27+00:00,solana:EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump,solana,EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump,myCoin,liquidity,50,0.000002333,,77611.02,2333.37,0.2,1686,1501,7.68,7.68,,,,
 2026-12-07T18:30:27+00:00,solana:tos9xJsSpqcAnVudZY9vdec4CKdikLi8FetgRLcxPLS,solana,tos9xJsSpqcAnVudZY9vdec4CKdikLi8FetgRLcxPLS,PLS,liquidity,45,0.000002760,,18778.85,2760.46,0.14,265,264,43.44,43.44,,,,
 2026-12-07T18:30:27+00:00,starknet:0x051a4598bd3005974026567a8b03b43964bf4b5ad2e389f6c4bfb81d17714c15,starknet,0x051a4598bd3005974026567a8b03b43964bf4b5ad2e389f6c4bfb81d17714c15,ETP,other chain,67,0.00002219,11033.09,17298.42,22197,26.56,152,66,57.52,32.12,,,,
+2026-12-07T18:40:20+00:00,solana:DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG,solana,DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG,TITCOIN,liquidity,55,0.00002052,,65969.88,20527.37,14.31,781,574,112,531,,,,
