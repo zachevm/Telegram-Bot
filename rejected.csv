@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-17T17:00:20+00:00,solana:6PrBbWUciChkoYKEaJZJXjtiQnRJqiAgLMYTEnXbpump,solana,6PrBbWUciChkoYKEaJZJXjtiQnRJqiAgLMYTEnXbpump,JVOLT,price change,82,0.0002988,39325.74,788345.36,297203,1.87,28876,7611,-26.86,530,0.0001773,1.498e-06,1.477e-06,
-2026-11-17T17:10:22+00:00,solana:CLQNGkovtxwxTUSfutqfyQwcdvKVWwpVydnY99i9pump,solana,CLQNGkovtxwxTUSfutqfyQwcdvKVWwpVydnY99i9pump,NWO,liquidity,45,0.00001467,,43864.23,14676.26,0.1,772,586,437,437,2.523e-06,2.271e-06,2.155e-06,
 2026-11-17T17:10:22+00:00,solana:6ZtFYfhd7WytzfEMegFzSzubeNEyGDvuezJzWuJ1pump,solana,6ZtFYfhd7WytzfEMegFzSzubeNEyGDvuezJzWuJ1pump,LUCIA,liquidity,50,0.000009310,,61498.53,9310.12,0.12,1075,825,284,284,2.472e-06,4.493e-06,4.059e-06,
 2026-11-17T17:10:22+00:00,solana:DuCc4uCpYzaFxVXhEWTseXsGg6zGPd2RoALRQmEEXxja,solana,DuCc4uCpYzaFxVXhEWTseXsGg6zGPd2RoALRQmEEXxja,WANTED,liquidity,35,0.00001327,,17082.2,13271.71,0.03,219,111,261,261,3.06e-06,3.067e-06,3.28e-06,
 2026-11-17T17:10:22+00:00,solana:EjisF9nHQ6inF1dF37GVcqPXZSvzQLmwvxrzyQQHpump,solana,EjisF9nHQ6inF1dF37GVcqPXZSvzQLmwvxrzyQQHpump,Wen,liquidity,55,0.00002116,,75432.63,21160.51,4.31,710,561,44.8,504,8.155e-06,5.518e-06,6.131e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-08T22:40:24+00:00,solana:BYxrWAPFoQ8RfhexVQRZRgs2sq1ekaCcrB8A5Myypump,solana,BYxrWAPFoQ8RfhexVQRZRgs2sq1ekaCcrB8A5Myypump,BILLY,liquidity,40,0.000002026,,22847,2026.22,0.2,514,1143,-54.1,-54.1,,,,
 2026-12-08T22:40:24+00:00,elysium:0x9d1a78028C596df108330fAe5262D92705e2A8eD,elysium,0x9d1a78028C596df108330fAe5262D92705e2A8eD,KAIROS,liquidity,60,0.000005446,4883.85,18834.08,5447,1.85,159,134,-30.92,97.4,,,,
 2026-12-08T22:50:31+00:00,elysium:0x286F7346b8ff82e8b0e67059b4f94d4cE22f8F9a,elysium,0x286F7346b8ff82e8b0e67059b4f94d4cE22f8F9a,HERON,price change,87,0.0001158,31590.02,163052.68,115898,2.24,407,275,-7.4,1046,,,,
+2026-12-08T23:00:27+00:00,solana:7B5R8JPfojr6rbjGSx9pB8yi2Dm7ijro2uMmP9Vpparu,solana,7B5R8JPfojr6rbjGSx9pB8yi2Dm7ijro2uMmP9Vpparu,PARPS,liquidity,45,0.000002343,,18954.53,2343.97,0.11,300,269,40.42,40.42,,,,
+2026-12-08T23:00:27+00:00,solana:GU5sNnTW7jdXKnX4xjHtA9FXv3e3J3JEKF9CYxdkpump,solana,GU5sNnTW7jdXKnX4xjHtA9FXv3e3J3JEKF9CYxdkpump,zMEMO,liquidity,50,0.00001610,,57252.5,16107.57,0.14,887,540,205,205,,,,
