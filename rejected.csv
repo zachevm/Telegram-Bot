@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-19T16:30:23+00:00,solana:4uxxm6miqNY5KsBgwqL9Xj5eaDTdx3oKZbYEWkWipump,solana,4uxxm6miqNY5KsBgwqL9Xj5eaDTdx3oKZbYEWkWipump,ADAM,liquidity,40,0.000004430,,17897.86,4430.82,0.02,271,183,10.05,10.05,2.044e-06,2.065e-06,2.065e-06,
 2026-11-19T16:30:23+00:00,solana:HdSj2CR2Fkv5i8aybCidY8GUZswEjfFTt3vHBwszpump,solana,HdSj2CR2Fkv5i8aybCidY8GUZswEjfFTt3vHBwszpump,ANT,liquidity,25,0.000004788,,2616.98,4788.41,0.12,55,19,46.43,46.43,2.776e-06,2.474e-06,2.11e-06,
 2026-11-19T16:30:24+00:00,ethereum:0xd8Aa2557E62c508a8e167B711bab4172B74BC5d6,ethereum,0xd8Aa2557E62c508a8e167B711bab4172B74BC5d6,ANT,liquidity,65,0.000002256,2227.6,112007.51,2256,3.23,230,69,-99.45,18.46,2.256e-06,2.256e-06,1.788e-06,
 2026-11-19T16:40:26+00:00,solana:DNZpNGgc25ka2CLJq7dn46urgPCJDsAvH7XHNxFQpump,solana,DNZpNGgc25ka2CLJq7dn46urgPCJDsAvH7XHNxFQpump,MANDY,price change,67,0.0002346,33670.94,39546.33,234543,0.21,884,272,545,545,1.472e-06,1.342e-06,1.321e-06,
@@ -5954,7 +5953,7 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-12T11:30:25+00:00,solana:AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump,solana,AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump,Papita,liquidity,55,0.00001665,,52426.01,16653.96,2.08,1359,1042,32.8,896,1.316e-05,2.495e-06,,
 2026-12-12T11:50:23+00:00,solana:8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack,solana,8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack,JACK,liquidity,45,0.00001257,,32523.87,12577.71,0.76,689,482,180,180,1.444e-06,1.869e-06,,
 2026-12-12T12:00:22+00:00,solana:CHPwegdaXmUrVkDCJayqHkShwjmUAd7WhdFdzw1fWw4Q,solana,CHPwegdaXmUrVkDCJayqHkShwjmUAd7WhdFdzw1fWw4Q,POLAR,liquidity,40,0.00001035,,14126.08,10353.36,0.35,172,169,489,489,4.439e-06,1.839e-06,,
-2026-12-12T12:10:19+00:00,solana:28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump,solana,28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump,toshi,liquidity,45,0.000004839,,24090.94,4839.05,0.15,509,418,145,145,1.908e-06,,,
+2026-12-12T12:10:19+00:00,solana:28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump,solana,28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump,toshi,liquidity,45,0.000004839,,24090.94,4839.05,0.15,509,418,145,145,1.908e-06,1.744e-06,,
 2026-12-12T12:20:24+00:00,solana:EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump,solana,EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump,DOOMSDAY,liquidity,45,0.00001269,,31959.73,12695.3,0.08,768,512,476,476,2.114e-06,,,
 2026-12-12T12:30:45+00:00,solana:97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH,solana,97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH,ADAM,price change,95,0.0003384,53392.58,986564.2,338446,6.58,9919,8311,481,661,0.0003489,,,
 2026-12-12T12:30:45+00:00,solana:DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump,solana,DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump,BSP,liquidity,50,0.00001818,,50909.22,18189.88,0.25,1049,662,887,887,1.951e-05,,,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-12T18:00:23+00:00,solana:DipTJotpagCepXCrWCiqHK37Ug4ajfymGXChDqoNpump,solana,DipTJotpagCepXCrWCiqHK37Ug4ajfymGXChDqoNpump,CR7,liquidity,25,0.000001607,,247.05,1607.08,17.36,9,7,,-22,,,,
 2026-12-12T18:00:23+00:00,solana:GcHckBFZXjVERECXMpjShdMniL2cCLXhKpDgx1y31B4x,solana,GcHckBFZXjVERECXMpjShdMniL2cCLXhKpDgx1y31B4x,INFERNO,price change,60,0.00001157,7225.62,21603.02,11574,0.92,549,255,548,548,,,,
 2026-12-12T18:00:23+00:00,solana:B4q2KSuV1QDfcd2gce5uKvCqpia55GhrULitXomwpump,solana,B4q2KSuV1QDfcd2gce5uKvCqpia55GhrULitXomwpump,Cathy,liquidity,40,0.000007083,,22807.12,7083.95,190.67,565,413,36.92,313,,,,
+2026-12-12T18:10:19+00:00,solana:CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump,solana,CYqq3NPX1N2yxCxX1Qy8mV8vgr9e3pHhZp7RSV8Apump,FOMOCAT,liquidity,45,0.00001293,,12878.63,12933.84,1.25,214,169,56.33,683,,,,
