@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-19T14:50:18+00:00,solana:CUc3ZHbs3dXnQqVWByjU5v7MiDC93dw1BWdTwuP5pump,solana,CUc3ZHbs3dXnQqVWByjU5v7MiDC93dw1BWdTwuP5pump,GOONER,liquidity,30,0.000001321,1071.36,432.74,1287,598.02,16,11,-7.53,6.26,1.101e-06,1.12e-06,1.235e-06,
 2026-11-19T14:50:18+00:00,solana:8kbjC6s8NagnuHUdimmzdNSqkwjk3utw7zAXRthBGTA6,solana,8kbjC6s8NagnuHUdimmzdNSqkwjk3utw7zAXRthBGTA6,ROCKSTAR,liquidity,40,0.00001008,,19265.64,10088.84,0.75,234,149,203,203,6.89e-06,5.821e-06,3.176e-06,
 2026-11-19T15:00:22+00:00,solana:CSq6cyMqgxmBZjbqREApQkPJ3y1QZUgAqeTLepRspump,solana,CSq6cyMqgxmBZjbqREApQkPJ3y1QZUgAqeTLepRspump,Clawd,liquidity,60,0.00002241,,132702.57,22414.44,1.11,2071,1463,-18.05,453,8.161e-06,2.948e-06,2.726e-06,
 2026-11-19T15:00:22+00:00,ethereum:0x86AA796CBca08297E11EE8E1713cCffa7B46a2F4,ethereum,0x86AA796CBca08297E11EE8E1713cCffa7B46a2F4,ANT,age,35,0.000008864,7389.81,2524.93,8864,577.54,19,8,20.01,71.15,7.68e-06,4.171e-06,3.969e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-12T15:20:28+00:00,solana:B6vj67ZemSaWowiYckAttTvpQeC3NtQk8MmFkFFApump,solana,B6vj67ZemSaWowiYckAttTvpQeC3NtQk8MmFkFFApump,WOODY,liquidity,20,0.000001616,,342.12,1616.03,26.67,4,10,,-0.88,,,,
 2026-12-12T15:20:28+00:00,solana:C7eH66TMoc8h3YcNLCYEaAkrNFL4H5RsxJAsvsPKpump,solana,C7eH66TMoc8h3YcNLCYEaAkrNFL4H5RsxJAsvsPKpump,iPhone 20,liquidity,10,0.000001593,,0.97,1593.53,32.71,1,0,,,,,,
 2026-12-12T15:20:28+00:00,solana:GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump,solana,GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump,pump64,liquidity,45,0.000006726,,47714.22,6726.82,0.09,855,748,289,289,,,,
+2026-12-12T15:30:18+00:00,robinhood:0x0EEfdb0dFb3A0BAAc5303Aaad2225b8F0153da6d,robinhood,0x0EEfdb0dFb3A0BAAc5303Aaad2225b8F0153da6d,OXVA,other chain,60,0.00001365,9169.66,13814.41,12893,1.74,211,85,115,391,,,,
