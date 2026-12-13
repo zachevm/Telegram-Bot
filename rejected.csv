@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-19T20:50:25+00:00,solana:EM7yoFKQs7WMkJegWM2jo3UrcMV6idbsCfqm9HcCpump,solana,EM7yoFKQs7WMkJegWM2jo3UrcMV6idbsCfqm9HcCpump,FOUNDER,liquidity,40,0.000007304,,14423.72,7304.02,0.33,170,143,134,134,4.421e-06,4.21e-06,2.993e-06,
 2026-11-19T20:50:25+00:00,solana:3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump,solana,3guXwT9btWrL4jDFgKevD2fTvEbXEBsR99ZARqg5pump,DATITTY,liquidity,70,0.000001377,1452.44,420319.99,1366,2.44,13706,7095,-99.49,-96.25,1.379e-06,1.405e-06,1.314e-06,
 2026-11-19T21:00:23+00:00,solana:GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump,solana,GQngHP8P6s45MxWnU7JsocfV2HjPQdJZmCEAYKpBpump,MANDY,price change,72,0.0002573,35443.41,171532.92,257382,0.32,5176,1233,528,528,0.001306,0.001425,1.323e-06,
 2026-11-19T21:00:23+00:00,solana:69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump,solana,69MpnyRBqXbQtcZeYdRcpPRPHjwhGAPV7uT27cZcpump,Shatcoin,liquidity,70,0.000004973,3898.18,158749.95,4968,0.44,2632,2398,-83.81,-83.81,3.812e-06,4.228e-06,2.104e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-13T05:50:20+00:00,solana:2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump,solana,2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump,-‿-,liquidity,50,0.000009195,,50180.38,9195.84,0.57,720,544,151,151,,,,
 2026-12-13T06:00:24+00:00,solana:M43wufCcyHBUDccqvwiz6SbxCP7hdABXk1H7KxBpump,solana,M43wufCcyHBUDccqvwiz6SbxCP7hdABXk1H7KxBpump,tit ,liquidity,50,0.000007450,,41491.71,7450.82,2.81,957,598,-51.79,202,,,,
 2026-12-13T06:00:24+00:00,solana:G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump,solana,G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump,MEAT,liquidity,45,0.000006233,,22735.32,6233.85,0.09,474,342,266,266,,,,
+2026-12-13T06:20:20+00:00,solana:DbyimjDfs1XcNd2Ezm4Hme4v8G8xdgrWD2WPAFebpump,solana,DbyimjDfs1XcNd2Ezm4Hme4v8G8xdgrWD2WPAFebpump,THOR,liquidity,10,0.000003110,,0.97,3110.89,56.62,1,0,,,,,,
