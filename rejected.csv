@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-19T21:00:23+00:00,solana:6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump,solana,6ayRQ5AgLQpPnBgEQ5WP9iRt7t7mXmiUN98ZTtFJpump,CATMARIO,liquidity,70,0.000001547,1665.67,940607.19,1542,1.99,33541,14093,-99.65,-96.21,1.53e-06,1.585e-06,1.343e-06,
-2026-11-19T21:10:23+00:00,solana:FE92icFeAxUBq8PepguSajbm1qrNHhsNrzFhxWqNpump,solana,FE92icFeAxUBq8PepguSajbm1qrNHhsNrzFhxWqNpump,BASTION,tier B,70,0.00001424,8640.33,28727.05,13355,27.06,351,307,-8.71,305,5.589e-06,6.232e-06,4.193e-06,
 2026-11-19T21:10:23+00:00,solana:aVSrnRoQH9SPADvZ6ZzzZUS8MfvrooCvti8rkWcpump,solana,aVSrnRoQH9SPADvZ6ZzzZUS8MfvrooCvti8rkWcpump,ANTS,liquidity,35,,,,,0.67,543,333,,,NA,NA,NA,
 2026-11-19T21:10:23+00:00,solana:4V6DGWrMeKpQcpPmEGnuHqdAccno5q3JzJFTTh4opump,solana,4V6DGWrMeKpQcpPmEGnuHqdAccno5q3JzJFTTh4opump,FIONA ,tier B,82,0.00002746,11796.26,174177.07,27405,0.15,2633,2499,-8.46,-8.46,2.099e-05,5.836e-06,4.646e-06,
 2026-11-19T21:10:23+00:00,solana:GjPatzszbsUzQmaPxMUh7YDSRUXQDogUqfZugpxwpump,solana,GjPatzszbsUzQmaPxMUh7YDSRUXQDogUqfZugpxwpump,Mancy,liquidity,40,0.00002018,,23976.28,20189.1,0.85,461,171,518,518,2.039e-06,2.023e-06,1.99e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-13T06:30:24+00:00,bsc:0xB7F9A1643a26Cf91399F4Fe486A804d279047777,bsc,0xB7F9A1643a26Cf91399F4Fe486A804d279047777,量子金库,price change,62,0.00001533,13811.77,15772.52,15332,0.24,278,102,506,506,,,,
 2026-12-13T06:30:24+00:00,solana:AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump,solana,AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump,CHEWNALD,liquidity,75,0.000001387,1526.8,1433187.46,1386,3.84,9952,6372,-99.81,-94.21,,,,
 2026-12-13T06:40:19+00:00,solana:DKeqW61MK6yjt3fSxQcfCxKkfXNFqbsjCeaTj4Evpump,solana,DKeqW61MK6yjt3fSxQcfCxKkfXNFqbsjCeaTj4Evpump,PUMPFLIX,liquidity,50,0.000006896,,34528.19,6896.42,13.37,590,432,19.17,117,,,,
+2026-12-13T07:00:21+00:00,solana:E2KXGgiznofDqYugwu9VtjdAt1XXRFMFg1JjpEUTpump,solana,E2KXGgiznofDqYugwu9VtjdAt1XXRFMFg1JjpEUTpump,ENDGAME,liquidity,25,0.000001082,1085.01,0.55,1081,57.37,0,1,,,,,,
+2026-12-13T07:00:21+00:00,solana:ByzounzkL48TkY32v9TA5S5gnaYHWpDUQ5t3Sd2upmkd,solana,ByzounzkL48TkY32v9TA5S5gnaYHWpDUQ5t3Sd2upmkd,POSTFUN,liquidity,50,0.000005370,,31652.44,5370.59,1.47,685,639,219,229,,,,
