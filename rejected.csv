@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-19T22:30:25+00:00,solana:3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump,solana,3Cc9wjDGyaqwdipFW1Ldydou8X5GJHfftHdyFrERpump,RCTY,liquidity,55,0.00003089,,56771.66,30892.89,9.8,594,434,916,698,2.319e-05,1.024e-05,3.955e-06,
-2026-11-19T22:30:25+00:00,solana:GJVKc1AZi7MMGPuht4kwLnZX9cJwLRBUXjEGUF6twpfx,solana,GJVKc1AZi7MMGPuht4kwLnZX9cJwLRBUXjEGUF6twpfx,FIONA,tier B,77,0.00002781,11234.51,74193.22,26829,0.63,1187,1010,-6.4,-6.4,3.456e-05,3.448e-05,1.224e-05,
 2026-11-19T22:30:25+00:00,solana:Fg47SoNimCdfidSiP2jrU1VzUcenuip59LCU5ZA9pump,solana,Fg47SoNimCdfidSiP2jrU1VzUcenuip59LCU5ZA9pump,AI,liquidity,35,0.000006497,,9604.66,6497.39,0.22,132,100,75.09,75.09,3.306e-06,3.06e-06,3.06e-06,
 2026-11-19T22:30:25+00:00,solana:HepGju9tSkDxC6kJR6am6aAei386XAQRjNRbXxdCpump,solana,HepGju9tSkDxC6kJR6am6aAei386XAQRjNRbXxdCpump,SMT,liquidity,45,0.000002430,,46343.3,2430.3,0.13,337,447,9.09,9.09,2.262e-06,2.231e-06,2.191e-06,
 2026-11-19T22:30:25+00:00,solana:9r5KAsg1WZNDL3ePH6HrYgd9MB4H133Np3JriRfuiyh1,solana,9r5KAsg1WZNDL3ePH6HrYgd9MB4H133Np3JriRfuiyh1,CLIPR,liquidity,40,0.000005086,,17423.16,5086.58,0.23,257,217,128,128,3.371e-06,2.499e-06,2.14e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-13T11:10:22+00:00,bsc:0x0565C1FdB49b216B2238A0f25564482FB2C0a7a0,bsc,0x0565C1FdB49b216B2238A0f25564482FB2C0a7a0,Tickets,liquidity,15,0.0000000000001404,0,900.36,,10.29,12,1,,-100,,,,
 2026-12-13T11:40:22+00:00,solana:EDx2zCrTB8PKfbkaqkAK8GH5C9TY1WCYYnwty4dmpump,solana,EDx2zCrTB8PKfbkaqkAK8GH5C9TY1WCYYnwty4dmpump,alarmcat,liquidity,40,0.000001602,,7219.09,1602.61,14.02,124,116,,-4.7,,,,
 2026-12-13T11:40:22+00:00,solana:2Ms9R1ZxWT7TgmfMxG91qaRHGxDwzCagABojZ2FqbUoK,solana,2Ms9R1ZxWT7TgmfMxG91qaRHGxDwzCagABojZ2FqbUoK,gambling,liquidity,45,0.000007883,,20074.17,7883.56,0.13,445,273,374,374,,,,
+2026-12-13T11:50:18+00:00,solana:G8QiX5ms5iThWbpHALgY7vZ3xPp8ynmRDguZXtA3pump,solana,G8QiX5ms5iThWbpHALgY7vZ3xPp8ynmRDguZXtA3pump,LSD,liquidity,25,0.00000009518,,92.39,95.18,16.8,15,23,,-94.65,,,,
+2026-12-13T11:50:19+00:00,solana:WGDw3SURqg8H4dEZkvupUtToaEi5y3eMc2qcv3Upump,solana,WGDw3SURqg8H4dEZkvupUtToaEi5y3eMc2qcv3Upump,Catoshi,liquidity,30,0.000002486,,1593.23,2486.58,0.75,44,25,54.57,54.57,,,,
