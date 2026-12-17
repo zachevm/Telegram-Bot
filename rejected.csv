@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-23T09:30:23+00:00,solana:A2jLaCC7v3VjXP8gEgCQNbTWEvizYuQ82jFEYfzipump,solana,A2jLaCC7v3VjXP8gEgCQNbTWEvizYuQ82jFEYfzipump,Holdsgiving,liquidity,45,0.00002123,,26421.25,21235.39,0.36,651,371,762,762,2.478e-05,2.524e-06,1.717e-06,
 2026-11-23T09:30:23+00:00,solana:E2hYmgX5hst6V1KmGBtz46gQ33UtUarmiEMc6QRCpump,solana,E2hYmgX5hst6V1KmGBtz46gQ33UtUarmiEMc6QRCpump,Trench,liquidity,50,0.000008446,,51440.21,8446.96,0.17,1148,698,51.57,51.57,1.216e-05,7.886e-06,1.876e-06,
 2026-11-23T09:50:22+00:00,solana:x2gx8geqcSNvFrM4UY1h4jbWKFZ5RvVXQpJuF9ktTaW,solana,x2gx8geqcSNvFrM4UY1h4jbWKFZ5RvVXQpJuF9ktTaW,1984,liquidity,50,0.00001534,,41163.2,15347.68,18.28,623,406,9.19,690,1.522e-05,1.411e-05,7.09e-06,
 2026-11-23T09:50:22+00:00,solana:8Ugc1FHaeK6iXQrnUpztxhhNHqucFwaqC35A4Kjjpump,solana,8Ugc1FHaeK6iXQrnUpztxhhNHqucFwaqC35A4Kjjpump,Loaf,liquidity,50,0.00001715,,84963.99,17153.82,0.19,1376,1100,600,600,2.339e-05,1.64e-05,7.776e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-17T07:30:26+00:00,solana:GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump,solana,GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump,FORTMAS,liquidity,45,0.000007902,,43943.89,7902.34,0.17,961,741,98.91,98.91,,,,
 2026-12-17T07:40:23+00:00,solana:DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump,solana,DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump,Tutu,liquidity,45,0.000009692,,31579.34,9692.76,0.35,696,471,487,487,,,,
 2026-12-17T07:40:23+00:00,ethereum:0x903c43D2793821FC87b4170D8B0F48Be4950709b,ethereum,0x903c43D2793821FC87b4170D8B0F48Be4950709b,CAT,liquidity,50,0.000009168,4859.97,10759.93,9169,0.52,102,60,474,474,,,,
+2026-12-17T07:50:20+00:00,bsc:0xdcF611f285571CFA2f2d2DE7aff1E0542c2B7777,bsc,0xdcF611f285571CFA2f2d2DE7aff1E0542c2B7777,ANSEM,trades,40,0.000002368,5243.92,735.79,2368,18.54,2,2,,-3.52,,,,
