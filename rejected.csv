@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-23T07:20:24+00:00,solana:BJeEE9WCP1HZqT1D3heD9Do96D4dnEcNoDHspvQapump,solana,BJeEE9WCP1HZqT1D3heD9Do96D4dnEcNoDHspvQapump,task,liquidity,50,0.00001687,,56017.6,16872.72,0.19,1194,727,205,205,4.543e-06,3.072e-06,2.401e-06,
 2026-11-23T07:30:22+00:00,solana:65XuqFhkZrKHK7SRKjtfmPZkBgyQo2n8J9Rwc2mVpump,solana,65XuqFhkZrKHK7SRKjtfmPZkBgyQo2n8J9Rwc2mVpump,PLUME,liquidity,55,0.000008607,,51833.6,8607.98,11.2,725,613,-1.48,313,8.292e-06,9.638e-06,7.569e-06,
 2026-11-23T07:50:18+00:00,solana:A9HEXT7dAaky5TUKErNKK4f1TLauhWg3JFNXkZWTpump,solana,A9HEXT7dAaky5TUKErNKK4f1TLauhWg3JFNXkZWTpump,PumpGiving,liquidity,45,0.00002016,,40565.94,20163.11,0.29,810,639,723,723,4.418e-06,2.2e-06,2.212e-06,
 2026-11-23T08:00:20+00:00,solana:Bo3jkZs7RKFMfZspY4VvtNAJaXBCqqSq8s2qz5Cipump,solana,Bo3jkZs7RKFMfZspY4VvtNAJaXBCqqSq8s2qz5Cipump,MUSK,liquidity,40,0.000000006533,,1355.2,6.53,8.41,247,234,,-99.67,6.533e-09,6.533e-09,NA,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-17T05:50:31+00:00,solana:7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump,solana,7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump,SHITCOIN,liquidity,50,0.000006434,,85805.34,6434.27,0.22,1513,1116,-23.92,-23.92,,,,
 2026-12-17T06:10:21+00:00,base:0x872B2Fb2861b78A37718921217DA0252Ad3aa921,base,0x872B2Fb2861b78A37718921217DA0252Ad3aa921,wrappedandjudged,liquidity,20,0.000000000000000000000000000007396,0.1,0.21,,32.0,2,3,,-100,,,,
 2026-12-17T06:10:21+00:00,solana:Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M,solana,Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M,TOYS,price change,82,0.0003251,48835.62,181132.59,324743,0.4,1962,1362,608,608,,,,
+2026-12-17T06:30:18+00:00,solana:GGQZdnVZu8RTgoDe3TzWwAfMfmitearuef2e63YDpump,solana,GGQZdnVZu8RTgoDe3TzWwAfMfmitearuef2e63YDpump,AGENT,liquidity,40,0.000002050,1859.35,961.56,2051,71.9,18,16,,39.47,,,,
