@@ -1,6 +1,4 @@
 [
-  "solana:8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump",
-  "solana:82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
   "solana:F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump",
   "solana:4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump",
   "solana:BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump",
@@ -998,5 +996,7 @@
   "solana:6ejNmshsy8nc7RLExDhTU2oSvbPgCm5jPk4nEp8xpump",
   "bsc:0x8538CDD6Fd820cEE7d89A39673C34F6FdA007777",
   "solana:HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump",
-  "solana:J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump"
+  "solana:J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump",
+  "solana:GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f",
+  "solana:7zhev1pvoojQHt1b2Cb2SpEJh8MxzaVV2z4voFQApump"
 ]
