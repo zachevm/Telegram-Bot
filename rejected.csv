@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-24T23:00:34+00:00,solana:FDv89drtnpyApMMLqy6D2PiDSxnGUs7jeHBF26ebpump,solana,FDv89drtnpyApMMLqy6D2PiDSxnGUs7jeHBF26ebpump,Town,liquidity,35,,,,,0.21,537,327,,,1.138e-06,9.392e-07,1.324e-06,
 2026-11-24T23:00:34+00:00,solana:G2YWYVbmgm7JZzFhXKSoE2nxZh8wwwRGWSyrBGqApump,solana,G2YWYVbmgm7JZzFhXKSoE2nxZh8wwwRGWSyrBGqApump,RAGE,liquidity,60,0.000005196,4086.05,34864.08,5197,0.18,675,755,-81.7,-81.7,3.046e-06,2.489e-06,1.629e-06,
 2026-11-24T23:10:22+00:00,solana:8LAJdLyUiQMfD14soVcVWBtTDCcwuUNeFjkyNKUTpump,solana,8LAJdLyUiQMfD14soVcVWBtTDCcwuUNeFjkyNKUTpump,JIM,liquidity,30,0.000001945,,4929.97,1945.11,4.86,24,25,,-13.89,1.945e-06,1.945e-06,NA,
 2026-11-24T23:10:22+00:00,solana:GYW5LKz3wK9EAoC62FVocPkbCrSpaXMcyfJSTJmbpump,solana,GYW5LKz3wK9EAoC62FVocPkbCrSpaXMcyfJSTJmbpump,Votr,liquidity,45,0.000008989,,30660.13,8989.54,0.09,324,238,343,343,2.038e-06,2.032e-06,2.047e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-18T23:20:27+00:00,solana:55Mo7ykr1TzkFtouE6pXW51qdqgx5A4aHy4GjXDipump,solana,55Mo7ykr1TzkFtouE6pXW51qdqgx5A4aHy4GjXDipump,AMC,liquidity,35,,,,,9.06,499,232,,,,,,
 2026-12-18T23:30:30+00:00,solana:8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV,solana,8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV,SAFEMARS,price change,82,0.0002097,29021.62,101008.75,209748,0.92,819,961,731,731,,,,
 2026-12-18T23:30:30+00:00,solana:4SEbZXjtYpsxCeMPnoswTH3iGezRjsNs4UHLh5Depump,solana,4SEbZXjtYpsxCeMPnoswTH3iGezRjsNs4UHLh5Depump,EIDOS,liquidity,50,0.000005806,,14944.88,5806.33,1.7,344,254,52.61,258,,,,
+2026-12-18T23:50:22+00:00,solana:FHHXjp8i3jTKaneF1Jx4uQifoZ4qAmRoLnaucksdoqmb,solana,FHHXjp8i3jTKaneF1Jx4uQifoZ4qAmRoLnaucksdoqmb,PEOPLE,liquidity,25,0.000003051,,1211.13,3051.03,5.64,1,1,,-28.78,,,,
