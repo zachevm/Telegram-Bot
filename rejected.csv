@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-25T22:30:24+00:00,solana:9YUVArgU8oJEkabSHYSMdejdFAmaLubEEzqfKQZdLy3Y,solana,9YUVArgU8oJEkabSHYSMdejdFAmaLubEEzqfKQZdLy3Y,hedged,liquidity,35,0.00003234,,37661.49,32341.61,0.29,250,99,701,701,4.171e-06,4.143e-06,4.009e-06,
-2026-11-25T22:30:24+00:00,solana:3Usy1ZyqiacJfvBU1DDJEkhFRYJhFFYpmCXX8ptqpump,solana,3Usy1ZyqiacJfvBU1DDJEkhFRYJhFFYpmCXX8ptqpump,RedditPump,liquidity,50,0.000008818,,73104.32,8818.02,0.15,1419,948,328,328,2.082e-06,2.048e-06,2.048e-06,
 2026-11-25T22:40:24+00:00,solana:6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump,solana,6HS1aeSk7osT5B1CzLp1HTRTAweFr5wurfMHS4vppump,Grodia,price change,80,0.0008128,63157.64,327056.96,812887,0.23,1876,750,2203,2203,0.001869,0.001157,1.544e-06,
 2026-11-25T22:50:22+00:00,solana:DbupMQcoyRjQhZr6BZfjmbHmGEFMJgNSxDTesz3bzX3i,solana,DbupMQcoyRjQhZr6BZfjmbHmGEFMJgNSxDTesz3bzX3i,ATLTICOM,liquidity,20,0.000001967,,758.85,1967.75,0.13,14,14,-0.28,-0.28,1.967e-06,1.967e-06,NA,
 2026-11-25T22:50:22+00:00,solana:JA78DVN8xUpXFV47CwLrSZZheoj13cb1A3FYqQWhKpwA,solana,JA78DVN8xUpXFV47CwLrSZZheoj13cb1A3FYqQWhKpwA,JABARIWA,liquidity,15,0.000001969,,238.76,1969.43,0.12,4,4,-0.2,-0.2,1.969e-06,1.969e-06,NA,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-20T04:20:24+00:00,solana:HdCMts4VbRP859dLAHYTBE2WchRzENUC7TAuUTsGpump,solana,HdCMts4VbRP859dLAHYTBE2WchRzENUC7TAuUTsGpump,Hacker,liquidity,25,0.000001151,1176.45,5.44,1151,29.48,0,4,,-1.34,,,,
 2026-12-20T04:20:24+00:00,solana:6tR5e5QNgWbGoxCeHR4nCTLJaYWR9JBfhQLAsKZEUMcu,solana,6tR5e5QNgWbGoxCeHR4nCTLJaYWR9JBfhQLAsKZEUMcu,glorp,liquidity,20,0.000007315,,6620.05,7315.61,,122,59,315,315,,,,
 2026-12-20T04:30:27+00:00,solana:3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump,solana,3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump,NOSAAS,liquidity,45,0.000008925,,43180.54,8925.95,0.09,800,731,61.63,61.63,,,,
+2026-12-20T04:40:23+00:00,solana:kjAxFyhtxXBGta23GEpsccgjo5rKSpytrPMXLEwpump,solana,kjAxFyhtxXBGta23GEpsccgjo5rKSpytrPMXLEwpump,vader,liquidity,40,,,,,1.62,460,374,,,,,,
+2026-12-20T04:40:23+00:00,ethereum:0x7F6212b46dDe466c27997913C8012f0D6f21B5c1,ethereum,0x7F6212b46dDe466c27997913C8012f0D6f21B5c1,PEPIUS,liquidity,70,0.000002312,2253.81,364397.83,2312,3.39,800,226,-98.96,38.21,,,,
