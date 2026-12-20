@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-26T03:20:29+00:00,solana:9HsN3g2jVtrF6frLwTzu2bvGTHs8qEYEvWWrpMJWpump,solana,9HsN3g2jVtrF6frLwTzu2bvGTHs8qEYEvWWrpMJWpump,DLD,liquidity,50,0.00001437,,46870.05,14378.84,11.34,872,644,16.18,438,1.207e-05,1.086e-05,7.725e-06,
-2026-11-26T03:20:29+00:00,solana:8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1,solana,8p5r57jYPKWZa3oWENFMvxbHytebHmeavqwxJ1R7P8Z1,PNP,liquidity,30,0.00001960,,8646.56,19605.53,1.69,131,53,894,857,1.96e-05,1.96e-05,9.349e-05,
 2026-11-26T03:30:25+00:00,solana:J4jSC3SSutcpdD4sT57KV8L4xWAStkRudTWDkaTADfvc,solana,J4jSC3SSutcpdD4sT57KV8L4xWAStkRudTWDkaTADfvc,TRM,liquidity,20,0.000001986,,1.45,1986.21,2.04,1,1,,-0.07,1.986e-06,1.986e-06,NA,
 2026-11-26T03:50:30+00:00,solana:HkywsKMf5FDj7QpgRE3BoE2nJqJauxEVbGjpnYe6pump,solana,HkywsKMf5FDj7QpgRE3BoE2nJqJauxEVbGjpnYe6pump,2,liquidity,45,0.00001742,,44632.57,17429.47,0.12,916,501,364,364,1.706e-05,1.367e-05,1.16e-05,
 2026-11-26T03:50:30+00:00,solana:2xoJEBPrfhNm6DbrUHj4EvMyZKEEZgXHxEK9DNXxpump,solana,2xoJEBPrfhNm6DbrUHj4EvMyZKEEZgXHxEK9DNXxpump,Bull,liquidity,50,0.00001167,,70116.81,11674.08,0.34,1684,1016,333,333,5.315e-06,2.873e-06,2.437e-06,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-20T11:30:24+00:00,solana:Ho85isANVZ1dN1P7qw7JYdG11GWheLpyHtTaCmGNxhLd,solana,Ho85isANVZ1dN1P7qw7JYdG11GWheLpyHtTaCmGNxhLd,RC,liquidity,30,0.00001218,1793.42,54.21,12183,55.05,2,4,,-2.09,,,,
 2026-12-20T11:40:38+00:00,solana:36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump,solana,36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump,Wochi,liquidity,45,0.00002040,,22248.24,20408.16,0.78,444,387,720,720,,,,
 2026-12-20T11:40:38+00:00,solana:G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump,solana,G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump,CAT,liquidity,45,0.000008621,,36506.89,8621.47,0.37,724,486,124,124,,,,
+2026-12-20T11:50:25+00:00,solana:Ha1urcbay3nMTdSEdcA8e5M52V695dCTTPTpDx9Rpump,solana,Ha1urcbay3nMTdSEdcA8e5M52V695dCTTPTpDx9Rpump,SGR,liquidity,10,0.000001673,,0.11,1673.57,1.02,1,0,,,,,,
+2026-12-20T11:50:25+00:00,solana:3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump,solana,3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump,Billion,liquidity,40,0.00001002,,22601.57,10026.12,0.07,532,250,80.1,80.1,,,,
