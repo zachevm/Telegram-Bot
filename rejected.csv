@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-26T03:10:22+00:00,robinhood:0x33e8a3E73bfeB324A40164730c3659827f2cd3E8,robinhood,0x33e8a3E73bfeB324A40164730c3659827f2cd3E8,SCRPT,tier B,52,0.00003567,14402.49,1165.27,35676,0.22,15,11,1.1,1.1,3.19e-05,2.938e-05,3.482e-05,
 2026-11-26T03:10:22+00:00,elysium:0x21c62A3c57dff0eE1964dCa2232b5e15610EF912,elysium,0x21c62A3c57dff0eE1964dCa2232b5e15610EF912,FAMULUS,price change,82,0.00002420,13335.35,53526.87,24202,9.72,464,260,54.18,761,2.171e-05,2.052e-05,2.013e-05,
 2026-11-26T03:20:29+00:00,solana:CathB8zpiGRsBpiRCnGkER3tZk77Jozho183yKfspump,solana,CathB8zpiGRsBpiRCnGkER3tZk77Jozho183yKfspump,Harlod,liquidity,45,0.000009232,,24974.9,9232.19,0.3,473,290,206,206,2.306e-06,2.066e-06,2.027e-06,
 2026-11-26T03:20:29+00:00,solana:9HsN3g2jVtrF6frLwTzu2bvGTHs8qEYEvWWrpMJWpump,solana,9HsN3g2jVtrF6frLwTzu2bvGTHs8qEYEvWWrpMJWpump,DLD,liquidity,50,0.00001437,,46870.05,14378.84,11.34,872,644,16.18,438,1.207e-05,1.086e-05,7.725e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-20T11:10:28+00:00,solana:4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH,solana,4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH,GENERATE,liquidity,40,0.00001715,,24241.46,17154.13,0.96,308,185,345,345,,,,
 2026-12-20T11:20:29+00:00,solana:FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump,solana,FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump,Planwise,liquidity,25,0.000008586,,6491.97,8586.36,0.39,119,50,279,279,,,,
 2026-12-20T11:20:29+00:00,solana:7wrRfcsGqpcRiScUPk8WwfthhJ6UbPWUP4CyhM4Ypump,solana,7wrRfcsGqpcRiScUPk8WwfthhJ6UbPWUP4CyhM4Ypump,Glopsicle,liquidity,60,0.00002457,,115297.72,24574.74,11.92,2100,1777,278,1107,,,,
+2026-12-20T11:30:24+00:00,solana:Ho85isANVZ1dN1P7qw7JYdG11GWheLpyHtTaCmGNxhLd,solana,Ho85isANVZ1dN1P7qw7JYdG11GWheLpyHtTaCmGNxhLd,RC,liquidity,30,0.00001218,1793.42,54.21,12183,55.05,2,4,,-2.09,,,,
