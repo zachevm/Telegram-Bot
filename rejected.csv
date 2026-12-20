@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-26T13:40:21+00:00,solana:F6mWeJPJWGUqsZXFkVY8KCLGx6WR89R6uxBBvNompump,solana,F6mWeJPJWGUqsZXFkVY8KCLGx6WR89R6uxBBvNompump, KVORK,liquidity,65,0.000001354,2661.14,362374.14,1354,11105.24,747,636,-99.45,-81.09,1.356e-06,1.328e-06,1.362e-06,
 2026-11-26T13:50:24+00:00,solana:28CHojUCrapfuLZZAvuNUVmJfmHrTQcnuz596X1Epump,solana,28CHojUCrapfuLZZAvuNUVmJfmHrTQcnuz596X1Epump,sel,liquidity,40,0.000007356,,13467.49,7356.89,0.26,355,180,211,211,3.107e-06,2.144e-06,2.155e-06,
 2026-11-26T14:00:21+00:00,solana:B5aqaiWPaFyQWMg3p3mB6aAfakEW2RMD42VyXFi1ppXp,solana,B5aqaiWPaFyQWMg3p3mB6aAfakEW2RMD42VyXFi1ppXp,pairless,liquidity,55,0.00001604,,105368.35,16042.22,0.33,1883,1322,567,567,3.239e-06,2.655e-06,2.241e-06,
 2026-11-26T14:00:21+00:00,solana:4vbuokfGdjPdbs2sNZLyR375L9qeMghwjsEEtXfEpump,solana,4vbuokfGdjPdbs2sNZLyR375L9qeMghwjsEEtXfEpump,PI,liquidity,35,,,,,0.61,1040,665,,,NA,NA,NA,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-20T21:00:26+00:00,solana:E1o4fwrYwKd2m7QKf9Ru2eTHZLCvSTUwNuvU7W1gpump,solana,E1o4fwrYwKd2m7QKf9Ru2eTHZLCvSTUwNuvU7W1gpump,XiaoPang,liquidity,60,0.000003672,2971.13,21195.27,3666,0.08,433,544,-85.36,-85.36,,,,
 2026-12-20T21:00:26+00:00,solana:3Hiu7EYU9wHhiH9L2FZW2qTE1KQC4RYZAqYqo3YGETCH,solana,3Hiu7EYU9wHhiH9L2FZW2qTE1KQC4RYZAqYqo3YGETCH,BITCOIN,liquidity,60,0.00002384,,155820.16,23844.04,18.84,2047,1646,45.55,534,,,,
 2026-12-20T21:00:26+00:00,ink:0x3bBB2ab796a263E75090aB22509340f740dC3f7a,ink,0x3bBB2ab796a263E75090aB22509340f740dC3f7a,STONKPAD,other chain,72,0.00002436,15704.5,39826.81,24366,0.36,352,199,488,488,,,,
+2026-12-20T21:10:27+00:00,solana:29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump,solana,29555nqsGe26JNdWaZoZ7sUSgJ2GS5h3p2ajAvNjpump,FWOGBOY,liquidity,45,0.000002072,,23544.09,2072.51,0.14,467,418,1.53,1.53,,,,
