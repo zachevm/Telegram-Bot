@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-27T15:20:27+00:00,elysium:0x67D24EbEBa094E50E0fFc88649D55Bf4073A6df7,elysium,0x67D24EbEBa094E50E0fFc88649D55Bf4073A6df7,DUOS,other chain,57,0.00002579,16534.8,17387.14,25798,0.14,87,34,125,125,2.418e-05,5.148e-05,5.091e-05,
 2026-11-27T15:20:27+00:00,elysium:0x4CA45116BD1C26a803fBeaE6101Ab8AAA331375C,elysium,0x4CA45116BD1C26a803fBeaE6101Ab8AAA331375C,Pеrp,price change,82,0.00002741,11516.44,90933.16,27413,17.79,629,430,-31.35,1424,2.076e-05,2.508e-05,7.424e-05,
 2026-11-27T15:30:25+00:00,solana:7B4wbDfartViuEBPYkWLWif6JdG6VzwBjvEPf6ivZKJt,solana,7B4wbDfartViuEBPYkWLWif6JdG6VzwBjvEPf6ivZKJt,QCAT,liquidity,50,0.000009846,,70108.63,9846.31,0.28,1171,743,141,141,6.585e-06,4.257e-06,3.594e-06,
 2026-11-27T15:30:25+00:00,solana:FffpauKdYCWrWv3Jfrtq5EXoZMaWSH5JnHArad2qGhXk,solana,FffpauKdYCWrWv3Jfrtq5EXoZMaWSH5JnHArad2qGhXk,RingPay,liquidity,40,0.000008258,,15337.21,8258.18,0.3,208,136,179,179,2.888e-06,2.862e-06,2.835e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-22T05:10:30+00:00,solana:CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,solana,CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump,SOLT,liquidity,45,0.00001698,,27212.35,16982.33,0.47,466,333,854,854,,,,
 2026-12-22T05:20:26+00:00,solana:6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS,solana,6JzYqBER9cBhroA4ipVX6oR7JJAgnGdR9Es8YDakRuqS,LADDER,liquidity,30,0.000008539,,7259.14,8539.71,0.31,159,78,423,423,,,,
 2026-12-22T05:30:43+00:00,solana:HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump,solana,HorUCSj2waTxbCegjaXRMfPap6yNrrtGVs7ekM7zpump,FAUSTIAN,liquidity,25,0.000009326,,6486.56,9326.37,0.51,124,58,282,282,,,,
+2026-12-22T05:40:23+00:00,solana:5BmBLLFSb31RdVnodic2Gfaa3TrvnQphy3xmb5TApump,solana,5BmBLLFSb31RdVnodic2Gfaa3TrvnQphy3xmb5TApump,nuggets,liquidity,35,0.000000008525,,836.89,8.53,10.26,117,112,,-99.47,,,,
