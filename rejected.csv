@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-27T20:30:19+00:00,solana:31BkktjuXPzqLYdHifaBhn56SHzygimsf9T4XoUwvVD4,solana,31BkktjuXPzqLYdHifaBhn56SHzygimsf9T4XoUwvVD4,HOLLER,liquidity,50,0.000006210,,62900.33,6210.47,0.29,1009,826,199,199,2.526e-06,2.254e-06,2.173e-06,
 2026-11-27T20:30:19+00:00,solana:GzdUV4xe5Rmt34iNBoNKBzf4t8b8y3Pigu3iRcT8pump,solana,GzdUV4xe5Rmt34iNBoNKBzf4t8b8y3Pigu3iRcT8pump,Commotitty,liquidity,65,0.000001292,1311.76,81976.79,1293,0.32,1731,1769,-96.42,-96.42,1.304e-06,1.402e-06,1.289e-06,
 2026-11-27T20:40:25+00:00,solana:DhwRtGWU6Kk95Xt847GH9118WARW6dMmBFaKXvbhpump,solana,DhwRtGWU6Kk95Xt847GH9118WARW6dMmBFaKXvbhpump,SNIBBU,liquidity,50,0.00001958,,58832.37,19580.8,0.18,918,620,444,444,1.145e-05,5.672e-06,4.012e-06,
 2026-11-27T20:40:25+00:00,solana:FdcHpGpwNuBwLyFuzp5gDz2MbzDmZ65W1wmJvTEwpump,solana,FdcHpGpwNuBwLyFuzp5gDz2MbzDmZ65W1wmJvTEwpump,DEGENMAS,liquidity,40,0.000009108,,56703.1,9108.34,0.22,854,4879,348,348,2.586e-06,2.154e-06,2.032e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-22T19:00:49+00:00,solana:HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump,solana,HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump,Rato,liquidity,45,0.00001131,,20919.91,11310.91,0.23,339,206,581,581,,,,
 2026-12-22T19:00:49+00:00,solana:8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump,solana,8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump,CACHE,liquidity,45,0.000006494,,23789.33,6494.62,0.26,337,269,235,235,,,,
 2026-12-22T19:00:49+00:00,ink:0x47DfE4536B2D66D859Fa93018D0509C881f5C67B,ink,0x47DfE4536B2D66D859Fa93018D0509C881f5C67B,INKED,price change,67,0.00002922,15689.02,44436.63,27852,0.37,264,145,795,795,,,,
+2026-12-22T19:10:22+00:00,solana:5NPdTawsx6Q628xn4MUVYvQ6RVwGAqpqhoGLGYtKiQYK,solana,5NPdTawsx6Q628xn4MUVYvQ6RVwGAqpqhoGLGYtKiQYK,SLP,liquidity,30,0.000009968,,7855.57,9968.76,96.84,103,76,-20.36,-6.48,,,,
