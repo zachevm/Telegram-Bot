@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-29T10:50:21+00:00,elysium:0x885A81084B67E4DD58DB5ac77618198bfa62Dd8e,elysium,0x885A81084B67E4DD58DB5ac77618198bfa62Dd8e,NEXSIUM,liquidity,60,0.000003318,3274.01,15760.3,3215,2.94,191,144,-54.96,19.36,3.235e-06,3.247e-06,2.97e-06,
 2026-11-29T11:00:22+00:00,solana:83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump,solana,83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump,CASINU,liquidity,45,0.000006861,,45924.86,6861.08,0.26,1105,808,232,232,3.019e-06,2.082e-06,2.024e-06,
 2026-11-29T11:10:19+00:00,solana:9iTnbEw2f45sMr2F5uMkzSTsr8kscZR9wdWJqgM7bonk,solana,9iTnbEw2f45sMr2F5uMkzSTsr8kscZR9wdWJqgM7bonk,Flucape,liquidity,35,0.1327,0,21463.74,132703,5.18,151,40,,52.7,0.04411,0.04411,NA,
 2026-11-29T11:10:19+00:00,solana:Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump,solana,Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump,噗噗,liquidity,60,0.00001462,,107773.04,14629.58,2.21,1594,1244,4.55,486,7.509e-06,6.402e-06,3.389e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-24T07:10:26+00:00,solana:7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump,solana,7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump,HOLDMAS,liquidity,50,0.000003136,,55414.7,3136.24,0.25,1207,873,56.07,56.07,,,,
 2026-12-24T07:20:23+00:00,solana:HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump,solana,HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump,UNAGE,liquidity,45,0.000009972,,27950.01,9972.44,0.52,508,375,428,428,,,,
 2026-12-24T07:30:32+00:00,robinhood:0x865E1a3609B7F7E59075123Ac7fABD3b46412A1f,robinhood,0x865E1a3609B7F7E59075123Ac7fABD3b46412A1f,PONFLASH,liquidity,40,0.000004803,4473.94,4360.56,4804,0.32,38,19,73.93,73.93,,,,
+2026-12-24T07:40:19+00:00,solana:8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump,solana,8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump,curveball,liquidity,45,0.00001591,,46664.68,15916.41,0.13,960,532,52.42,52.42,,,,
