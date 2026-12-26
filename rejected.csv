@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-11-30T16:30:24+00:00,solana:476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump,solana,476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump,Nothing,liquidity,50,0.00001255,,56229.38,12554.74,0.3,1342,931,279,279,3.186e-06,2.203e-06,2.16e-06,
 2026-11-30T16:30:24+00:00,elysium:0xB219b708CEfDEC5d79282D0CDbef32842F593F47,elysium,0xB219b708CEfDEC5d79282D0CDbef32842F593F47,DELTA,other chain,67,0.00002177,12735,35257.38,21772,0.19,201,123,215,215,9.944e-06,2.963e-06,3.058e-06,
 2026-11-30T16:30:24+00:00,solana:C8JsvFw4XyJzNyRTgrZXKbLTZeABygRATTEQetWe6HqA,solana,C8JsvFw4XyJzNyRTgrZXKbLTZeABygRATTEQetWe6HqA,QUANT,liquidity,35,,,,,0.09,516,342,-52.38,-52.38,NA,NA,NA,
 2026-11-30T16:30:25+00:00,robinhood:0xd75ae454af29f869f0dc96c94ac6886528c54c7f,robinhood,0xd75ae454af29f869f0dc96c94ac6886528c54c7f,LOOM,liquidity,5,0.00009605,1.78,6.55,94148,0.57,2,0,149,149,9.605e-05,9.605e-05,1.548e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-26T11:20:26+00:00,ethereum:0xeBd1Ae7b2e6e7Cd74a38118227E97FA3E8397E6E,ethereum,0xeBd1Ae7b2e6e7Cd74a38118227E97FA3E8397E6E,PEPE++,price change,60,0.00002468,8895.09,26016.9,24689,0.28,162,98,1440,1440,,,,
 2026-12-26T11:40:25+00:00,solana:2fLBji9YXnDNUhgTPWAzU34NS1DRoWg4cREQDquqpump,solana,2fLBji9YXnDNUhgTPWAzU34NS1DRoWg4cREQDquqpump,Pepe,liquidity,40,0.000001687,,5866.1,1687.9,1.68,109,155,,-23.42,,,,
 2026-12-26T11:50:24+00:00,solana:HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump,solana,HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump,DUCKY,liquidity,45,0.000004101,,22578.37,4101.2,0.88,572,441,37.89,37.89,,,,
+2026-12-26T12:00:25+00:00,solana:HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump,solana,HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump,Trenchnet,liquidity,45,0.000001753,,21597.95,1753.59,0.68,337,319,-22.93,-22.93,,,,
