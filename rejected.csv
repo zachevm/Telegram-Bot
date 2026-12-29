@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-01T21:10:24+00:00,elysium:0xAA8731b410D17a3C5dB513E359196589849E07E2,elysium,0xAA8731b410D17a3C5dB513E359196589849E07E2,OSTR,other chain,62,0.00001460,10376.32,18642.14,14609,0.62,186,87,348,348,1.091e-05,1.024e-05,7.76e-06,
 2026-12-01T21:10:24+00:00,elysium:0xCf1c03DeD35908fBa146A5c96136F3C38df2DC79,elysium,0xCf1c03DeD35908fBa146A5c96136F3C38df2DC79,SELINOS,liquidity,60,0.000003155,3149.43,50195.42,3124,1.0,234,195,-60.99,-60.99,2.964e-06,2.934e-06,2.891e-06,
 2026-12-01T21:30:37+00:00,solana:5gxhhjWvDVNGBhhCrfXuMPXTjwWuc7sza1ZtNJSCqQk2,solana,5gxhhjWvDVNGBhhCrfXuMPXTjwWuc7sza1ZtNJSCqQk2,THE VOICE,liquidity,15,0.000002061,,147.45,2061.42,1.85,1,2,,-6.35,2.061e-06,2.061e-06,NA,
 2026-12-01T21:30:37+00:00,solana:Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump,solana,Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump,OFFCUT,liquidity,45,0.00001283,,24179.76,12833.54,0.26,619,360,488,488,0.0001298,6.629e-05,7.862e-05,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-29T10:40:24+00:00,solana:2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump,solana,2c8WvitkAT2LNHJnK6LWyw332WWcejQHqw7Lq3FPpump,UNFOLLOW,liquidity,45,0.000003722,,26925.79,3722.92,0.19,625,480,-26.38,-26.38,,,,
 2026-12-29T10:50:26+00:00,solana:29JxawNM1Av2T9YXraHxwFfRwtBpSewkafDhvYUjpump,solana,29JxawNM1Av2T9YXraHxwFfRwtBpSewkafDhvYUjpump,AGI,liquidity,20,0.000001649,,2.33,1649.58,17.13,1,1,,-0.13,,,,
 2026-12-29T10:50:26+00:00,solana:fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump,solana,fPDbXeW4X6sfAgdiJRsSVt1oa333LRGmxS6jbKGpump,WEIRD,liquidity,40,0.000008391,,12248.96,8391.6,0.06,179,120,387,387,,,,
+2026-12-29T11:00:25+00:00,solana:29JxhCeMbnJFxkDTUdU73ME7BAcjrXrfstHJzhzGpump,solana,29JxhCeMbnJFxkDTUdU73ME7BAcjrXrfstHJzhzGpump,AGI,liquidity,20,0.000001649,,2.33,1649.58,17.3,1,1,,-0.13,,,,
