@@ -1,5 +1,4 @@
 [
-  "solana:6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump",
   "solana:47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump",
   "solana:2cJKCVC2jWjayLuE2LU9WLvKcrC8qUkMiNwVjMj5pump",
   "solana:7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump",
@@ -998,5 +997,6 @@
   "solana:54Vv1mcmB4N51DuGGjnjgbyJVhccSTQ75Qck2PbEpump",
   "solana:FfGgRpgRwCyrRj4NUyuGmqVum7ZHCvzgTZoKRRpqpump",
   "solana:3j3KnogEzTQACRH9ggXGcnfKgUsDTtkSmGFKuQ9Cpump",
-  "solana:8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump"
+  "solana:8WhVKGgc27gy1eeET5gmS2N5GxHSvFH6XjwE7tCLpump",
+  "ethereum:0x662AD359418bF15DcccBEd7d3dAf99f163417351"
 ]
