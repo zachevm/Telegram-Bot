@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-02T11:50:28+00:00,solana:ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump,solana,ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump,KURO,liquidity,45,0.00001642,,11019.26,16423.8,2.05,174,156,1.37,502,1.671e-05,2.171e-05,2.299e-05,
-2026-12-02T11:50:28+00:00,solana:39ti8g6CV1hoUiYkyGqVmRpcD4SFHmdmwXJTBdsdcode,solana,39ti8g6CV1hoUiYkyGqVmRpcD4SFHmdmwXJTBdsdcode,encᴗde,liquidity,45,0.000002726,,37356.42,2726.34,0.13,740,549,-59.86,-59.86,2.121e-06,2.059e-06,1.837e-06,
 2026-12-02T11:50:28+00:00,elysium:0x8A4948a9Cc382C6894a62c138B1bc21297c0B050,elysium,0x8A4948a9Cc382C6894a62c138B1bc21297c0B050,LEVER,other chain,55,0.00001043,8026.6,11122.84,9982,0.32,120,76,240,240,2.172e-05,9.077e-06,9.59e-06,
 2026-12-02T12:10:26+00:00,solana:4pJweZXYPbNoYnvZtB3TWr7atd5F5ewRbpzS67yxpKqt,solana,4pJweZXYPbNoYnvZtB3TWr7atd5F5ewRbpzS67yxpKqt,Hasson,liquidity,35,0.000002068,,3324.11,2068.8,22.08,34,33,,-16.13,2.068e-06,NA,NA,
 2026-12-02T12:10:27+00:00,elysium:0xADaab8e4C0048D230Dd67C9db920f23c7BF8EB43,elysium,0xADaab8e4C0048D230Dd67C9db920f23c7BF8EB43,ISOB,other chain,65,0.00001446,9383.34,26003.15,13877,7.46,357,180,25.11,447,1.15e-05,4.363e-05,1.006e-05,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-30T06:10:34+00:00,solana:2c9P1qnDdtaQs14RVawFotDaJ5Rzv6KwpRdjKPRPpump,solana,2c9P1qnDdtaQs14RVawFotDaJ5Rzv6KwpRdjKPRPpump,68,liquidity,45,0.00001494,,40108.99,14948.82,0.45,662,501,456,456,,,,
 2026-12-30T06:20:25+00:00,solana:Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump,solana,Cw834YgeTzZ8YHBj4YMAjCGsgD4aEeDMmLJUgiwepump,NOCAP,liquidity,45,0.000004963,,15554.35,4963.31,0.12,330,197,187,187,,,,
 2026-12-30T06:20:25+00:00,solana:9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump,solana,9bQ8c3PftgMfFoRZLzoN12j3jm7HpxVpShLn55dtpump,POOLS,liquidity,45,0.00001663,,44822.33,16630.95,0.59,637,517,852,852,,,,
+2026-12-30T06:40:21+00:00,solana:2HTZ1VHLPocyMc7qWShqa9GCRM7PJhKr3oFvkvx4pump,solana,2HTZ1VHLPocyMc7qWShqa9GCRM7PJhKr3oFvkvx4pump,DONATING,liquidity,50,0.00001219,,63955.7,12197.42,0.18,1016,856,32.93,32.93,,,,
+2026-12-30T06:40:21+00:00,solana:BC7x3ziffpFNcsoEpUXJb3T7cUFaFQJMtzynNFg8pump,solana,BC7x3ziffpFNcsoEpUXJb3T7cUFaFQJMtzynNFg8pump,Leedsichthys,liquidity,60,0.000003642,3077.21,40730.73,3637,0.15,804,723,-85.21,-85.21,,,,
