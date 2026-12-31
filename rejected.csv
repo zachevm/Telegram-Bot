@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-03T08:20:33+00:00,elysium:0x9CEc95E722B5c500939203109a43d6A829b6605a,elysium,0x9CEc95E722B5c500939203109a43d6A829b6605a,SAFE,liquidity,75,0.000001854,1854.05,1441802.6,1854,1.23,6327,3712,-99.52,-81.7,1.842e-06,1.842e-06,1.963e-06,
 2026-12-03T08:30:27+00:00,solana:AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump,solana,AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump,HAMSTER,liquidity,50,0.00001153,,61561.94,11530.2,0.77,1017,717,428,428,6.934e-06,1.306e-05,4.084e-05,
 2026-12-03T08:40:24+00:00,solana:3ZdgeNgj9Rp99UMusnRUGHQKb1JLeXiUBNbkMSMUpump,solana,3ZdgeNgj9Rp99UMusnRUGHQKb1JLeXiUBNbkMSMUpump,CRYPTO,liquidity,45,0.000001908,,16374.75,1908.57,2.92,195,190,-1.73,-26.7,1.908e-06,1.908e-06,1.882e-06,
 2026-12-03T08:50:25+00:00,solana:GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump,solana,GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump,pqchain,liquidity,50,0.000009003,,52414.33,9003.68,0.08,709,513,2.78,2.78,2.07e-06,1.98e-06,1.962e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2026-12-31T22:20:23+00:00,solana:9c3HjKr5iUosHtwieT2LyBo7htXLJQk7ZNxCyFfapump,solana,9c3HjKr5iUosHtwieT2LyBo7htXLJQk7ZNxCyFfapump,wMEMES,liquidity,45,0.000009219,,20750.43,9219.92,0.05,305,228,428,428,,,,
 2026-12-31T22:20:23+00:00,solana:airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy,solana,airtuENFvfhJLXvRuHFcCe6RKGVmdYYbUEAFDEbRrTy,ONAIR,liquidity,60,0.000005884,4068.76,29959.58,5878,0.07,651,688,-76.66,-76.66,,,,
 2026-12-31T22:20:23+00:00,solana:WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump,solana,WWgTJudUYQPKzMWWzG66zv5WMKhpuR1CZrL5yBbpump,Bullyear,liquidity,50,0.000006026,,88053.38,6026.34,0.23,2273,1574,138,138,,,,
+2026-12-31T22:30:21+00:00,solana:9fSSM7NMemwDNZghZiMkDUjc2VEeYjsXbFvACiQGNCcp,solana,9fSSM7NMemwDNZghZiMkDUjc2VEeYjsXbFvACiQGNCcp,DIG,liquidity,25,0.000003331,,2301.03,3331.99,0.24,43,20,79.04,79.04,,,,
