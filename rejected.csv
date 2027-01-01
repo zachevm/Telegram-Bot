@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-03T17:30:26+00:00,solana:B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone,solana,B1yWr3qE5dz8SDnP3X6X77CjfPjtYvqvJN94jQkiRone,ONE,liquidity,45,15795.77,,44481.16,15795.77,0.35,592,374,713,713,7981.41,28095.48,28095.48,
-2026-12-03T17:40:23+00:00,solana:NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump,solana,NprdLr7ByE7ZjKFEwMc4s6rLzAS2m8NBG4bNojWpump,RPOW,liquidity,45,0.000009160,,11377.45,9160.63,1.07,143,112,91.69,157,3.407e-06,2.896e-06,2.896e-06,
 2026-12-03T17:50:23+00:00,solana:Ch7FE1SisXE5JXWPaBqwY8H7EqmVamnymHVY2E9WVyKA,solana,Ch7FE1SisXE5JXWPaBqwY8H7EqmVamnymHVY2E9WVyKA,XBT,liquidity,45,0.000008754,,41196.88,8754.27,0.07,746,520,357,357,1.928e-06,2.002e-06,1.884e-06,
 2026-12-03T18:00:32+00:00,solana:ACWcqCzyVa1TC7eVocsqujyYFCZBnqYSPnvuMJEUpump,solana,ACWcqCzyVa1TC7eVocsqujyYFCZBnqYSPnvuMJEUpump,$SIMPSONS,liquidity,25,0.0000003139,,970.74,313.96,0.05,61,48,-83.71,-83.71,3.138e-07,3.138e-07,NA,
 2026-12-03T18:20:27+00:00,elysium:0x2900764E61e5139c1811BEe53AE5e8c0c1e732d8,elysium,0x2900764E61e5139c1811BEe53AE5e8c0c1e732d8,SEALWORK,liquidity,45,0.000004569,4010.49,5556.9,4569,0.25,107,62,133,133,2.366e-05,1.391e-05,1.322e-05,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2027-01-01T11:50:18+00:00,solana:AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,solana,AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump,Opium,price change,82,0.0001699,27791.02,285890.74,169952,0.29,4093,4966,608,608,,,,
 2027-01-01T12:00:18+00:00,solana:GBekfbcjhUcV88gnGYXXRkvckxKWibsVh3nr4EBdpump,solana,GBekfbcjhUcV88gnGYXXRkvckxKWibsVh3nr4EBdpump,LOCAL,liquidity,10,0.000001882,,0.86,1882.08,33.83,0,2,,0.77,,,,
 2027-01-01T12:10:20+00:00,solana:57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,solana,57MQ1E3GQNiLVkCxbws6ziQESrnhozpCf7JzpPBHpump,xQc,liquidity,45,0.00001012,,20550.96,10128.11,0.23,405,295,478,478,,,,
+2027-01-01T12:30:17+00:00,solana:EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump,solana,EXA7w6WrNXXmWKy7k1MSSL1GvhkMyDUfue6P2zKhpump,EWE,liquidity,45,0.00001391,,39328.18,13916.69,0.67,347,249,676,676,,,,
+2027-01-01T12:30:17+00:00,solana:EAV7GfnUEFYS7BvUgcSxVFHwwLKk8qoumznJrvvnpump,solana,EAV7GfnUEFYS7BvUgcSxVFHwwLKk8qoumznJrvvnpump,LIKELY,liquidity,55,0.000005874,,62998.06,5874.13,13.77,983,984,-13.58,118,,,,
