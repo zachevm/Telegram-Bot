@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-04T02:20:23+00:00,solana:5BCxuqaibLTBqQxUrch8FFieKqe8pdk5DPFc3P9J7Qsv,solana,5BCxuqaibLTBqQxUrch8FFieKqe8pdk5DPFc3P9J7Qsv,JOLLYFICATION,liquidity,55,0.00001837,,65524.13,18377.68,22.75,758,663,15.8,505,2.095e-05,1.312e-05,1.448e-05,
 2026-12-04T02:20:23+00:00,solana:AwZrnJqMwNr2xpsLYyiHnS4BXcJtRmN2oMoKYxtdnAjE,solana,AwZrnJqMwNr2xpsLYyiHnS4BXcJtRmN2oMoKYxtdnAjE,Invoice,liquidity,5,0.000009923,1.28,0.06,9823,0.14,0,2,-9.41,-9.41,4.285e-06,2.936e-06,2.936e-06,
 2026-12-04T02:20:24+00:00,solana:Hs6nAuGFjzZKRuaN922LotgEkBv9aPEuGpbM6a6Jpump,solana,Hs6nAuGFjzZKRuaN922LotgEkBv9aPEuGpbM6a6Jpump,MAXXAURAPEPE,liquidity,45,0.000004949,,18858.14,4949.21,0.18,347,276,149,149,1.974e-06,1.921e-06,1.943e-06,
 2026-12-04T02:30:22+00:00,solana:Q2LuZL4kb6CX3zyvg5xQh6TGLuqK8SmM2k4kjurUDrh,solana,Q2LuZL4kb6CX3zyvg5xQh6TGLuqK8SmM2k4kjurUDrh,SWIFT,liquidity,25,0.0001008,,1228.85,100813.63,5.85,155,20,,16.94,0.0001008,0.0001008,NA,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2027-01-01T23:20:24+00:00,solana:D1FuW85paKFZw9uFWWMeBMkBXzs57QMZuEhP6LjAtJ4y,solana,D1FuW85paKFZw9uFWWMeBMkBXzs57QMZuEhP6LjAtJ4y,ISRAEL,liquidity,5,0.0000000001462,,0.02,0.15,0.04,1,0,,,,,,
 2027-01-01T23:20:24+00:00,solana:21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump,solana,21EBsA6ujJc49hcDXorqi4h8rzCaAEyR8sJt6shgpump,Skynet,liquidity,55,0.000002186,,54785.02,2186.84,9.64,1575,1223,-12.72,-5.7,,,,
 2027-01-01T23:20:24+00:00,solana:Bx1FN98Fw574pvCcgtcFio2i7wY6xpYVXhnswcTcpump,solana,Bx1FN98Fw574pvCcgtcFio2i7wY6xpYVXhnswcTcpump,Afterglow,liquidity,50,0.000009938,,53468.62,9938.08,0.35,819,688,345,345,,,,
+2027-01-01T23:30:21+00:00,bsc:0xb79Fa440B4e791154910c2CbEdb335e8fD3b4200,bsc,0xb79Fa440B4e791154910c2CbEdb335e8fD3b4200,AlJazeera,liquidity,20,0.4354,139.15,165.11,4355,2.57,34,6,,5092,,,,
