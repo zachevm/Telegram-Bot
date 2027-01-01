@@ -1,5 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-03T16:50:48+00:00,elysium:0xF213DAdADa52fAFC40039d608C54C075787d5B8D,elysium,0xF213DAdADa52fAFC40039d608C54C075787d5B8D,PI,price change,77,0.00006761,21115.89,79578.91,67613,0.47,468,333,3337,3337,5.851e-05,4.52e-06,4.52e-06,
 2026-12-03T16:50:49+00:00,elysium:0x5Dc40ED2bfc50eDaea60F46e725D2105b8e1193b,elysium,0x5Dc40ED2bfc50eDaea60F46e725D2105b8e1193b,QUANTLANA,other chain,82,0.00001816,11459.84,181727.57,18169,2.93,1098,414,-77.86,496,1.801e-05,1.782e-05,2.627e-06,
 2026-12-03T17:00:27+00:00,solana:CZtnBSji4oSUz2EdQkxRjPPffNTMQR1htrYZugEVxxwF,solana,CZtnBSji4oSUz2EdQkxRjPPffNTMQR1htrYZugEVxxwF,RAPHAEL,liquidity,15,0.000001915,,12.86,1915.19,0.16,5,3,-0.2,-0.2,1.915e-06,1.915e-06,NA,
 2026-12-03T17:00:27+00:00,solana:5hmpb9F3dR29fNjrUaQtz5muGn3dqGvAqQaHUKUVpump,solana,5hmpb9F3dR29fNjrUaQtz5muGn3dqGvAqQaHUKUVpump,QSOL,liquidity,45,0.000006537,,33732.32,6537.32,0.24,663,451,113,113,2.054e-06,1.986e-06,1.964e-06,
@@ -5999,3 +5998,4 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2027-01-01T10:20:21+00:00,solana:Cx9JjVBbCxrYLwJsBC7att8GQhwo67BXMWGjbqjwpump,solana,Cx9JjVBbCxrYLwJsBC7att8GQhwo67BXMWGjbqjwpump,LENNY,liquidity,45,0.000005854,,31395.25,5854.45,0.11,624,422,60.45,60.45,,,,
 2027-01-01T10:20:21+00:00,solana:5n7k6K4jw5hwnyaHCWPNH6SM4aRxj62eAsGNRWgWpump,solana,5n7k6K4jw5hwnyaHCWPNH6SM4aRxj62eAsGNRWgWpump,Pawson,liquidity,50,0.000002179,,86765.09,2179.79,0.18,1527,1413,-44.38,-44.38,,,,
 2027-01-01T10:20:21+00:00,solana:GsSSzWjqFV9c72FNeidkom8DCaG4CpjThsp2US9Rpump,solana,GsSSzWjqFV9c72FNeidkom8DCaG4CpjThsp2US9Rpump,100x,liquidity,45,0.000002352,,47976.97,2352.31,0.26,1405,925,14.61,14.61,,,,
+2027-01-01T10:30:19+00:00,solana:4ZHWRZ5WjoFC3fS9YsmUxcqWkrD8qd5hn5LyDMzwpump,solana,4ZHWRZ5WjoFC3fS9YsmUxcqWkrD8qd5hn5LyDMzwpump,2027,liquidity,45,0.000009178,,37933.94,9178.73,0.22,827,528,325,325,,,,
