@@ -1,6 +1,4 @@
 time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_24h,market_cap,age_hours,buys_24h,sells_24h,change_1h,change_24h,price_1h,price_6h,price_24h,chk_fails
-2026-12-04T08:10:25+00:00,solana:HXnHoL9KN8FQDdGDKhgNLZsvP3SABXWUc12hzBrcpump,solana,HXnHoL9KN8FQDdGDKhgNLZsvP3SABXWUc12hzBrcpump,DATABLOCKS,liquidity,40,0.000007177,,11315.42,7177.7,0.17,171,144,209,209,2.962e-06,2.486e-06,2.14e-06,
-2026-12-04T08:10:25+00:00,solana:gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2,solana,gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2,gantry,liquidity,45,0.000009162,,15335.98,9162.63,0.3,486,383,361,361,9.133e-06,2.048e-06,1.737e-06,
 2026-12-04T08:40:24+00:00,solana:GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ,solana,GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ,SI,liquidity,50,0.00001065,,71073.23,10655.74,0.67,1583,914,132,132,2.702e-05,3.965e-06,3.165e-06,
 2026-12-04T08:50:21+00:00,bsc:0x6e9Eea3e82E6d5aCAD8e234B69230861FD1E7777,bsc,0x6e9Eea3e82E6d5aCAD8e234B69230861FD1E7777,STAR,trades,35,0.000003384,7489.66,34.2,3384,58.5,1,2,,,3.384e-06,3.384e-06,NA,
 2026-12-04T08:50:21+00:00,solana:51LQoabGhHGdcZtG8pw3EGTDTAoiEPuzWSUCDuq9pump,solana,51LQoabGhHGdcZtG8pw3EGTDTAoiEPuzWSUCDuq9pump,Book,liquidity,20,,,,,5.24,3,3,,,NA,NA,NA,
@@ -5999,3 +5997,5 @@ time,token_id,chain,address,symbol,reason,score,price_usd,liquidity_usd,volume_2
 2027-01-02T04:50:20+00:00,solana:Cdhp1sSpGbEkniLL5NHteXPxppSMj6VK8MS8rKZMbook,solana,Cdhp1sSpGbEkniLL5NHteXPxppSMj6VK8MS8rKZMbook,BOOKIE,liquidity,45,0.00001162,,41624.53,11628.44,0.11,647,420,15.35,15.35,,,,
 2027-01-02T04:50:20+00:00,solana:8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump,solana,8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump,PINATA,liquidity,50,0.000002317,,61057.27,2317.5,0.18,1221,1270,5.84,5.84,,,,
 2027-01-02T04:50:20+00:00,solana:9p4TRNBvXX3XabUC3okTsSorDeHFGwGnd79UbeSUig2W,solana,9p4TRNBvXX3XabUC3okTsSorDeHFGwGnd79UbeSUig2W,WB,liquidity,45,0.000005855,,11293.24,5855.81,2.35,192,123,7.1,258,,,,
+2027-01-02T05:10:20+00:00,solana:SUNCqaz3WhfxFj9vzeihrFEYW2SV3YgVo6QRZPhTqdu,solana,SUNCqaz3WhfxFj9vzeihrFEYW2SV3YgVo6QRZPhTqdu,TAEYANG,liquidity,35,0.00001109,,9407.17,11095.06,102.54,134,112,182,184,,,,
+2027-01-02T05:10:20+00:00,solana:Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump,solana,Bhhe58c9Vh3bs5qYghYqKjibMWMHqwNMjsJbpyzkpump,AEVO,liquidity,45,0.00001565,,56829.87,15659.7,0.3,1379,741,836,836,,,,
